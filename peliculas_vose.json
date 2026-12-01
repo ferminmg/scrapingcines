@@ -6,7 +6,7 @@
             {
                 "fecha": "2026-12-01",
                 "hora": "20:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103661&eventCode=112469"
+                "enlace_entradas": ""
             },
             {
                 "fecha": "2026-12-02",
@@ -17,6 +17,31 @@
                 "fecha": "2026-12-03",
                 "hora": "21:40",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103693&eventCode=112469"
+            },
+            {
+                "fecha": "2026-12-04",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103707&eventCode=112469"
+            },
+            {
+                "fecha": "2026-12-06",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103727&eventCode=112469"
+            },
+            {
+                "fecha": "2026-12-07",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103745&eventCode=112469"
+            },
+            {
+                "fecha": "2026-12-08",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103797&eventCode=112469"
+            },
+            {
+                "fecha": "2026-12-09",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103763&eventCode=112469"
             }
         ],
         "cine": "Golem Baiona",
@@ -46,6 +71,36 @@
                 "fecha": "2026-12-03",
                 "hora": "22:15",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103688&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-04",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103710&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-05",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103788&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-06",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103730&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-07",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103748&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-08",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103800&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-09",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103766&eventCode=112974"
             }
         ],
         "cine": "Golem Baiona",
@@ -75,6 +130,50 @@
         "año": "1994",
         "tmdb_id": 10452,
         "nota": "KLASIKOAK 2026"
+    },
+    {
+        "título": "Club Kid",
+        "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-04",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103713&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-05",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103784&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-06",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103733&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-07",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103751&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-08",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103803&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-09",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103769&eventCode=117039"
+            }
+        ],
+        "cine": "Golem Baiona",
+        "director": "Jordan Firstman",
+        "duración": "122 min",
+        "actores": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell-Baptiste",
+        "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
+        "año": "2026",
+        "tmdb_id": 1585239,
+        "nota": null
     },
     {
         "título": "Violación",
@@ -121,12 +220,12 @@
             {
                 "fecha": "2026-12-01",
                 "hora": "18:45",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93728&eventCode=116223"
+                "enlace_entradas": ""
             },
             {
                 "fecha": "2026-12-01",
                 "hora": "20:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93729&eventCode=116223"
+                "enlace_entradas": ""
             },
             {
                 "fecha": "2026-12-02",
@@ -147,6 +246,36 @@
                 "fecha": "2026-12-03",
                 "hora": "20:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93758&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-04",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93770&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-05",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93784&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-06",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93799&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-07",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93814&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-08",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93829&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-10",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93844&eventCode=116223"
             }
         ],
         "cine": "Golem Yamaguchi",
@@ -188,6 +317,94 @@
         "nota": null
     },
     {
+        "título": "Fatherland",
+        "cartel": "imagenes_peliculas/tmdb_mb1lrvrscumvg9mapktjlu58czc.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-04",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93775&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-05",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93790&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-06",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93805&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-07",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93820&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-08",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93835&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-10",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93850&eventCode=114536"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Paweł Pawlikowski",
+        "duración": "82 min",
+        "actores": "Sandra Hüller, Hanns Zischler, August Diehl, Anna Madeley, Devid Striesow",
+        "sinopsis": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
+        "año": "2026",
+        "tmdb_id": 1437696,
+        "nota": null
+    },
+    {
+        "título": "Primavera",
+        "cartel": "imagenes_peliculas/tmdb_yjijhyc3jkpp9lijvrsxwxtbzlo.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-04",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93852&eventCode=111467"
+            },
+            {
+                "fecha": "2026-12-05",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93782&eventCode=111467"
+            },
+            {
+                "fecha": "2026-12-06",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93797&eventCode=111467"
+            },
+            {
+                "fecha": "2026-12-07",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93812&eventCode=111467"
+            },
+            {
+                "fecha": "2026-12-08",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93827&eventCode=111467"
+            },
+            {
+                "fecha": "2026-12-10",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93842&eventCode=111467"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Damiano Michieletto",
+        "duración": "111 min",
+        "actores": "Tecla Insolia, Michele Riondino, Andrea Pennacchi, Fabrizia Sacchi, Hildegard De Stefano",
+        "sinopsis": "Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable.",
+        "año": "2025",
+        "tmdb_id": 1365683,
+        "nota": null
+    },
+    {
         "título": "La Pietà",
         "cartel": "imagenes_peliculas/tmdb_tiahegxollexqntrvd47wbvvyhg.jpg",
         "horarios": [
@@ -213,7 +430,7 @@
             {
                 "fecha": "2026-12-01",
                 "hora": "20:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231035&eventCode=112469"
+                "enlace_entradas": ""
             },
             {
                 "fecha": "2026-12-02",
