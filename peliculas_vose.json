@@ -1,13 +1,27 @@
 [
     {
+        "título": "La reina Margot",
+        "cartel": "imagenes_peliculas/tmdb_9vhnfdj8ztjkbq3oct8nmicgqu1.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-03",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=102608&eventCode=114655"
+            }
+        ],
+        "cine": "Golem Baiona",
+        "director": "Patrice Chéreau",
+        "duración": "138 min",
+        "actores": "Isabelle Adjani, Daniel Auteuil, Jean-Hugues Anglade, Vincent Perez, Virna Lisi",
+        "sinopsis": "París, Reino de Francia, 18 de agosto de 1572. Con el propósito de evitar el estallido de una guerra religiosa, la princesa católica Margarita de Valois, hermana del débil rey Carlos IX, se casa con el rey hugonote Enrique III de Navarra.",
+        "año": "1994",
+        "tmdb_id": 10452,
+        "nota": "KLASIKOAK 2026"
+    },
+    {
         "título": "Los Juegos del Hambre: Amanecer en la Cosecha",
         "cartel": "imagenes_peliculas/tmdb_jisgnenvk6jwnkzubi4pctxhh5t.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-02",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-03",
                 "hora": "21:40",
@@ -53,11 +67,6 @@
         "cartel": "imagenes_peliculas/tmdb_bldrhn76oinyielv1qw3tfdkqc8.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-02",
-                "hora": "22:15",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-03",
                 "hora": "22:15",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103688&eventCode=112974"
@@ -101,25 +110,6 @@
         "año": "2026",
         "tmdb_id": 891621,
         "nota": null
-    },
-    {
-        "título": "La reina Margot",
-        "cartel": "imagenes_peliculas/tmdb_9vhnfdj8ztjkbq3oct8nmicgqu1.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-03",
-                "hora": "19:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=102608&eventCode=114655"
-            }
-        ],
-        "cine": "Golem Baiona",
-        "director": "Patrice Chéreau",
-        "duración": "138 min",
-        "actores": "Isabelle Adjani, Daniel Auteuil, Jean-Hugues Anglade, Vincent Perez, Virna Lisi",
-        "sinopsis": "París, Reino de Francia, 18 de agosto de 1572. Con el propósito de evitar el estallido de una guerra religiosa, la princesa católica Margarita de Valois, hermana del débil rey Carlos IX, se casa con el rey hugonote Enrique III de Navarra.",
-        "año": "1994",
-        "tmdb_id": 10452,
-        "nota": "KLASIKOAK 2026"
     },
     {
         "título": "Club Kid",
@@ -208,16 +198,6 @@
         "cartel": "imagenes_peliculas/tmdb_3myauziqdqnraxpqka4zk5z163s.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-02",
-                "hora": "18:40",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2026-12-02",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-03",
                 "hora": "18:40",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93757&eventCode=116223"
@@ -276,11 +256,6 @@
         "título": "Sacamantecas",
         "cartel": "imagenes_peliculas/tmdb_7338fnwdzx9onpodzijh1oliugv.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-02",
-                "hora": "17:00",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-03",
                 "hora": "17:00",
@@ -417,11 +392,6 @@
         "título": "Los Juegos del Hambre: Amanecer en la Cosecha",
         "cartel": "imagenes_peliculas/tmdb_jisgnenvk6jwnkzubi4pctxhh5t.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-02",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-03",
                 "hora": "20:30",
