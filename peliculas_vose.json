@@ -218,6 +218,11 @@
         "cartel": "imagenes_peliculas/tmdb_yjijhyc3jkpp9lijvrsxwxtbzlo.jpg",
         "horarios": [
             {
+                "fecha": "2026-12-04",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93852&eventCode=111467"
+            },
+            {
                 "fecha": "2026-12-05",
                 "hora": "21:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93782&eventCode=111467"
@@ -255,50 +260,6 @@
         "sinopsis": "Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable.",
         "año": "2025",
         "tmdb_id": 1365683,
-        "nota": null
-    },
-    {
-        "título": "Rose",
-        "cartel": "imagenes_peliculas/tmdb_3myauziqdqnraxpqka4zk5z163s.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-05",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93784&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-06",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93799&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-07",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93814&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-08",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93829&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-09",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93861&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-10",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93844&eventCode=116223"
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "Markus Schleinzer",
-        "duración": "94 min",
-        "actores": "Sandra Hüller, Caro Braun, Marisa Growaldt, Robert Gwisdek, Godehard Giese",
-        "sinopsis": "En medio de la agitación de la Guerra de los Treinta Años, un misterioso soldado aparece en una apartada aldea protestante afirmando ser el heredero de una mansión abandonada hace mucho tiempo. Su búsqueda de reconocimiento y aceptación se ve complicada por un secreto: ha llegado a la aldea bajo una identidad y un nombre falsos, y fingiendo pertenecer a otro género. Sin embargo, Rose —que es el verdadero nombre del soldado— no se detendrá ante nada para lograr sus objetivos.",
-        "año": "2026",
-        "tmdb_id": 1176962,
         "nota": null
     },
     {
