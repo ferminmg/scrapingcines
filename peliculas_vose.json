@@ -1,117 +1,5 @@
 [
     {
-        "título": "La reina Margot",
-        "cartel": "imagenes_peliculas/tmdb_9vhnfdj8ztjkbq3oct8nmicgqu1.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-03",
-                "hora": "19:30",
-                "enlace_entradas": ""
-            }
-        ],
-        "cine": "Golem Baiona",
-        "director": "Patrice Chéreau",
-        "duración": "138 min",
-        "actores": "Isabelle Adjani, Daniel Auteuil, Jean-Hugues Anglade, Vincent Perez, Virna Lisi",
-        "sinopsis": "París, Reino de Francia, 18 de agosto de 1572. Con el propósito de evitar el estallido de una guerra religiosa, la princesa católica Margarita de Valois, hermana del débil rey Carlos IX, se casa con el rey hugonote Enrique III de Navarra.",
-        "año": "1994",
-        "tmdb_id": 10452,
-        "nota": "KLASIKOAK 2026"
-    },
-    {
-        "título": "Los Juegos del Hambre: Amanecer en la Cosecha",
-        "cartel": "imagenes_peliculas/tmdb_jisgnenvk6jwnkzubi4pctxhh5t.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-03",
-                "hora": "21:40",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2026-12-04",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103707&eventCode=112469"
-            },
-            {
-                "fecha": "2026-12-06",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103727&eventCode=112469"
-            },
-            {
-                "fecha": "2026-12-07",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103745&eventCode=112469"
-            },
-            {
-                "fecha": "2026-12-08",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103797&eventCode=112469"
-            },
-            {
-                "fecha": "2026-12-09",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103763&eventCode=112469"
-            }
-        ],
-        "cine": "Golem Baiona",
-        "director": "Francis Lawrence",
-        "duración": "159 min",
-        "actores": "Joseph Zada, Jesse Plemons, Mckenna Grace, Ralph Fiennes, Glenn Close",
-        "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-        "año": "2026",
-        "tmdb_id": 1300968,
-        "nota": null
-    },
-    {
-        "título": "Wild Horse Nine",
-        "cartel": "imagenes_peliculas/tmdb_bldrhn76oinyielv1qw3tfdkqc8.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-03",
-                "hora": "22:15",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2026-12-04",
-                "hora": "22:15",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103710&eventCode=112974"
-            },
-            {
-                "fecha": "2026-12-05",
-                "hora": "22:15",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103788&eventCode=112974"
-            },
-            {
-                "fecha": "2026-12-06",
-                "hora": "22:15",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103730&eventCode=112974"
-            },
-            {
-                "fecha": "2026-12-07",
-                "hora": "22:15",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103748&eventCode=112974"
-            },
-            {
-                "fecha": "2026-12-08",
-                "hora": "22:15",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103800&eventCode=112974"
-            },
-            {
-                "fecha": "2026-12-09",
-                "hora": "22:15",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103766&eventCode=112974"
-            }
-        ],
-        "cine": "Golem Baiona",
-        "director": "Martin McDonagh",
-        "duración": "117 min",
-        "actores": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo, Ailín Salas",
-        "sinopsis": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
-        "año": "2026",
-        "tmdb_id": 891621,
-        "nota": null
-    },
-    {
         "título": "Club Kid",
         "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
         "horarios": [
@@ -156,6 +44,89 @@
         "nota": null
     },
     {
+        "título": "Los Juegos del Hambre: Amanecer en la Cosecha",
+        "cartel": "imagenes_peliculas/tmdb_jisgnenvk6jwnkzubi4pctxhh5t.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-04",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103707&eventCode=112469"
+            },
+            {
+                "fecha": "2026-12-06",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103727&eventCode=112469"
+            },
+            {
+                "fecha": "2026-12-07",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103745&eventCode=112469"
+            },
+            {
+                "fecha": "2026-12-08",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103797&eventCode=112469"
+            },
+            {
+                "fecha": "2026-12-09",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103763&eventCode=112469"
+            }
+        ],
+        "cine": "Golem Baiona",
+        "director": "Francis Lawrence",
+        "duración": "159 min",
+        "actores": "Joseph Zada, Jesse Plemons, Mckenna Grace, Ralph Fiennes, Glenn Close",
+        "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+        "año": "2026",
+        "tmdb_id": 1300968,
+        "nota": null
+    },
+    {
+        "título": "Wild Horse Nine",
+        "cartel": "imagenes_peliculas/tmdb_bldrhn76oinyielv1qw3tfdkqc8.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-04",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103710&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-05",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103788&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-06",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103730&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-07",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103748&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-08",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103800&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-09",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103766&eventCode=112974"
+            }
+        ],
+        "cine": "Golem Baiona",
+        "director": "Martin McDonagh",
+        "duración": "117 min",
+        "actores": "John Malkovich, Sam Rockwell, Steve Buscemi, Mariana di Girolamo, Ailín Salas",
+        "sinopsis": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
+        "año": "2026",
+        "tmdb_id": 891621,
+        "nota": null
+    },
+    {
         "título": "Violación",
         "cartel": "imagenes_peliculas/tmdb_urberk5qohyc8abotoajiizhlgi.jpg",
         "horarios": [
@@ -192,84 +163,6 @@
         "año": "1974",
         "tmdb_id": 5121,
         "nota": "KLASIKOAK 2026"
-    },
-    {
-        "título": "Rose",
-        "cartel": "imagenes_peliculas/tmdb_3myauziqdqnraxpqka4zk5z163s.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-03",
-                "hora": "18:40",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2026-12-03",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2026-12-04",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93770&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-05",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93784&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-06",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93799&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-07",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93814&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-08",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93829&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-09",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93861&eventCode=116223"
-            },
-            {
-                "fecha": "2026-12-10",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93844&eventCode=116223"
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "Markus Schleinzer",
-        "duración": "94 min",
-        "actores": "Sandra Hüller, Caro Braun, Marisa Growaldt, Robert Gwisdek, Godehard Giese",
-        "sinopsis": "En medio de la agitación de la Guerra de los Treinta Años, un misterioso soldado aparece en una apartada aldea protestante afirmando ser el heredero de una mansión abandonada hace mucho tiempo. Su búsqueda de reconocimiento y aceptación se ve complicada por un secreto: ha llegado a la aldea bajo una identidad y un nombre falsos, y fingiendo pertenecer a otro género. Sin embargo, Rose —que es el verdadero nombre del soldado— no se detendrá ante nada para lograr sus objetivos.",
-        "año": "2026",
-        "tmdb_id": 1176962,
-        "nota": null
-    },
-    {
-        "título": "Sacamantecas",
-        "cartel": "imagenes_peliculas/tmdb_7338fnwdzx9onpodzijh1oliugv.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-03",
-                "hora": "17:00",
-                "enlace_entradas": ""
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "David Pérez Sañudo",
-        "duración": "102 min",
-        "actores": "Patricia López Arnaiz, Antonio de la Torre, Josean Bengoetxea, Eneko Sagardoy, Luis Callejo",
-        "sinopsis": "Álava, finales del siglo XIX. Mientras la III Guerra Carlista agoniza, varias mujeres aparecen estranguladas en las afueras de Vitoria. Ángela Berrosteguieta, hermana de una de las víctimas, llega en busca de justicia, decidida a demostrar que Juan Díaz de Garayo, un campesino analfabeto, es el responsable de los crímenes. Sin embargo, Pío Pinedo, jefe de los alguaciles, se enfrenta a la falta de recursos en tiempos de guerra y a la presión de las autoridades, que prefieren ocultar la creciente ola de asesinatos.",
-        "año": "2026",
-        "tmdb_id": 1371661,
-        "nota": null
     },
     {
         "título": "Fatherland",
@@ -370,6 +263,55 @@
         "nota": null
     },
     {
+        "título": "Rose",
+        "cartel": "imagenes_peliculas/tmdb_3myauziqdqnraxpqka4zk5z163s.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-04",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93770&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-05",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93784&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-06",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93799&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-07",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93814&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-08",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93829&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-09",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93861&eventCode=116223"
+            },
+            {
+                "fecha": "2026-12-10",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93844&eventCode=116223"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Markus Schleinzer",
+        "duración": "94 min",
+        "actores": "Sandra Hüller, Caro Braun, Marisa Growaldt, Robert Gwisdek, Godehard Giese",
+        "sinopsis": "En medio de la agitación de la Guerra de los Treinta Años, un misterioso soldado aparece en una apartada aldea protestante afirmando ser el heredero de una mansión abandonada hace mucho tiempo. Su búsqueda de reconocimiento y aceptación se ve complicada por un secreto: ha llegado a la aldea bajo una identidad y un nombre falsos, y fingiendo pertenecer a otro género. Sin embargo, Rose —que es el verdadero nombre del soldado— no se detendrá ante nada para lograr sus objetivos.",
+        "año": "2026",
+        "tmdb_id": 1176962,
+        "nota": null
+    },
+    {
         "título": "La Pietà",
         "cartel": "imagenes_peliculas/tmdb_tiahegxollexqntrvd47wbvvyhg.jpg",
         "horarios": [
@@ -387,25 +329,6 @@
         "año": "2026",
         "tmdb_id": 1648662,
         "nota": "Doc del mes"
-    },
-    {
-        "título": "Los Juegos del Hambre: Amanecer en la Cosecha",
-        "cartel": "imagenes_peliculas/tmdb_jisgnenvk6jwnkzubi4pctxhh5t.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-03",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            }
-        ],
-        "cine": "Golem La Morea",
-        "director": "Francis Lawrence",
-        "duración": "159 min",
-        "actores": "Joseph Zada, Jesse Plemons, Mckenna Grace, Ralph Fiennes, Glenn Close",
-        "sinopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-        "año": "2026",
-        "tmdb_id": 1300968,
-        "nota": null
     },
     {
         "título": "Spider-Man: Brand New Brand New Day",
