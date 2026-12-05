@@ -156,7 +156,7 @@
             {
                 "fecha": "2026-12-05",
                 "hora": "19:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93790&eventCode=114536"
+                "enlace_entradas": ""
             },
             {
                 "fecha": "2026-12-06",
@@ -255,6 +255,101 @@
         "año": "2026",
         "tmdb_id": 1648662,
         "nota": "Doc del mes"
+    },
+    {
+        "título": "Gosth, el final de la noche",
+        "cartel": "imagenes_peliculas/1796223892.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-14",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93874&eventCode=129558"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": null,
+        "duración": null,
+        "actores": null,
+        "sinopsis": null,
+        "año": null,
+        "tmdb_id": null,
+        "nota": "FAN 2026"
+    },
+    {
+        "título": "Puella Magi Madoka Magica. La noche de Walpurgis: el ascenso",
+        "cartel": "imagenes_peliculas/1796223612.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-15",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93875&eventCode=129559"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Akiyuki Shimboh",
+        "duración": "120 min",
+        "actores": "ANIMACIÓN",
+        "sinopsis": "Akemi Homura, que se convirtió en un demonio por su devoción a Madoka Kaname. En un mundo recién creado, las chicas mágicas vuelven a aparecer. Los engranajes del mundo de Puella Magi Madoka Magica comienzan a girar lentamente de nuevo.",
+        "año": null,
+        "tmdb_id": null,
+        "nota": "FAN 2026"
+    },
+    {
+        "título": "Suzume",
+        "cartel": "imagenes_peliculas/tmdb_j61glmo7nwcnwhnel0lht4nvgch.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-16",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93876&eventCode=129561"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Makoto Shinkai",
+        "duración": "121 min",
+        "actores": "Nanoka Hara, 松村北斗, 深津絵里, Shōta Sometani, Sairi Ito",
+        "sinopsis": "Suzume, una joven chica de diecisiete años que vive en un pueblo tranquilo en la región de Kyushu, en el suroeste de Japón. La historia comienza cuando Suzume conoce a un misterioso joven que busca una 'puerta'. Los dos viajan juntos y encuentran una puerta vieja en una casa abandonada en las montañas. Como si algo tirara de ella, Suzume extiende su mano hacia la puerta, lo que comienza una serie de eventos desafortunados en todo Japón.",
+        "año": "2022",
+        "tmdb_id": 916224,
+        "nota": "FAN 2026"
+    },
+    {
+        "título": "Paprika, detective de los sueños",
+        "cartel": "imagenes_peliculas/tmdb_j9qzkfkar9lmvrumn88te0d6qsc.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-17",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93878&eventCode=129565"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "今敏",
+        "duración": "90 min",
+        "actores": "Megumi Hayashibara, 江守徹, Katsunosuke Hori, Toru Furuya, Akio Otsuka",
+        "sinopsis": "El psiquiatra Atsuko Chiba ha desarrollado un método de terapia revolucionario denominado \"PT\", un prototipo de máquina experimental gracias a la cual es posible introducirse en la mente de los pacientes para tratar sus ansiedades. Pero uno de los modelos de PT es robado del laboratorio del Dr. Atsuko, y comienzan a utilizarlo para invadir las mentes de sus creadores, destruyendo sus personalidades mientras duermen.",
+        "año": "2006",
+        "tmdb_id": 4977,
+        "nota": "FAN 2026"
+    },
+    {
+        "título": "Ponyo en el Acantilado",
+        "cartel": "imagenes_peliculas/tmdb_ew6o3jobgnx8getvckianorvjka.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-17",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93877&eventCode=129564"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Hayao Miyazaki",
+        "duración": "100 min",
+        "actores": "神月柚莉愛, 土井洋輝, 所ジョージ, 山口智子, 天海祐希",
+        "sinopsis": "La historia se centra en Sosuke, un niño de 5 años, y su relación con una princesa pez que ansía convertirse en un ser humano. Libre adaptación de \"La sirenita\" que obtuvo muy buena acogida de la crítica en el Festival de Venecia 2008.",
+        "año": "2008",
+        "tmdb_id": 12429,
+        "nota": "FAN 2026"
     },
     {
         "título": "Spider-Man: Brand New Brand New Day",
