@@ -4,11 +4,6 @@
         "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-06",
-                "hora": "22:15",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-07",
                 "hora": "22:15",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103751&eventCode=117039"
@@ -38,11 +33,6 @@
         "cartel": "imagenes_peliculas/tmdb_jisgnenvk6jwnkzubi4pctxhh5t.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-06",
-                "hora": "21:40",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-07",
                 "hora": "21:40",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103745&eventCode=112469"
@@ -71,11 +61,6 @@
         "título": "Wild Horse Nine",
         "cartel": "imagenes_peliculas/tmdb_bldrhn76oinyielv1qw3tfdkqc8.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-06",
-                "hora": "22:15",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-07",
                 "hora": "22:15",
@@ -144,11 +129,6 @@
         "cartel": "imagenes_peliculas/tmdb_mb1lrvrscumvg9mapktjlu58czc.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-06",
-                "hora": "19:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-07",
                 "hora": "19:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93820&eventCode=114536"
@@ -183,11 +163,6 @@
         "cartel": "imagenes_peliculas/tmdb_yjijhyc3jkpp9lijvrsxwxtbzlo.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-06",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-07",
                 "hora": "21:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93883&eventCode=111467"
@@ -221,11 +196,6 @@
         "título": "Rose",
         "cartel": "imagenes_peliculas/tmdb_3myauziqdqnraxpqka4zk5z163s.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-06",
-                "hora": "19:00",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-07",
                 "hora": "19:00",
@@ -371,45 +341,6 @@
         "nota": "FAN 2026"
     },
     {
-        "título": "Spider-Man: Brand New Brand New Day",
-        "cartel": "imagenes_peliculas/tmdb_tluwrna7k0xfttdkdlykx1koscj.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-06",
-                "hora": "21:40",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2026-12-07",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231262&eventCode=104970"
-            },
-            {
-                "fecha": "2026-12-08",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231263&eventCode=104970"
-            },
-            {
-                "fecha": "2026-12-09",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231264&eventCode=104970"
-            },
-            {
-                "fecha": "2026-12-10",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231265&eventCode=104970"
-            }
-        ],
-        "cine": "Golem La Morea",
-        "director": "Destin Daniel Cretton",
-        "duración": "145 min",
-        "actores": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
-        "sinopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-        "año": "2026",
-        "tmdb_id": 969681,
-        "nota": null
-    },
-    {
         "título": "Dune",
         "cartel": "imagenes_peliculas/tmdb_v1uxezjhhak3ual6iu4qu73t1ha.jpg",
         "horarios": [
@@ -475,6 +406,40 @@
         "sinopsis": "Sigue el viaje mítico de Paul Atreides mientras se une a Chani y los Fremen en una guerra de venganza contra los conspiradores que destruyeron a su familia. Al enfrentarse a una elección entre el amor de su vida y el destino del universo conocido, Paul se esfuerza por evitar un futuro terrible que solo él puede prever.",
         "año": "2024",
         "tmdb_id": 693134,
+        "nota": null
+    },
+    {
+        "título": "Spider-Man: Brand New Brand New Day",
+        "cartel": "imagenes_peliculas/tmdb_tluwrna7k0xfttdkdlykx1koscj.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-07",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231262&eventCode=104970"
+            },
+            {
+                "fecha": "2026-12-08",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231263&eventCode=104970"
+            },
+            {
+                "fecha": "2026-12-09",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231264&eventCode=104970"
+            },
+            {
+                "fecha": "2026-12-10",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231265&eventCode=104970"
+            }
+        ],
+        "cine": "Golem La Morea",
+        "director": "Destin Daniel Cretton",
+        "duración": "145 min",
+        "actores": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
+        "sinopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+        "año": "2026",
+        "tmdb_id": 969681,
         "nota": null
     },
     {
