@@ -4,9 +4,9 @@
         "cartel": "imagenes_filmaffinity/tmdb_jIsgnEnvk6JWNkzUBi4pCtXhh5t.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-08",
-                "hora": "20:10",
-                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=los-juegos-del-hambre-amanecer-en-la-cosecha&session=35550"
+                "fecha": "2026-12-15",
+                "hora": "20:15",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=los-juegos-del-hambre-amanecer-en-la-cosecha&session=35726"
             }
         ],
         "cine": "Yelmo Itaroa",
@@ -135,5 +135,23 @@
         "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
         "año": "2026",
         "tmdb_id": 1003596
+    },
+    {
+        "título": "La odisea",
+        "cartel": "imagenes_filmaffinity/tmdb_wLSZhzbKI2lwYkS1uRjHyfi8CPQ.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-15",
+                "hora": "20:30",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=la-odisea&session=35723"
+            }
+        ],
+        "cine": "Yelmo Itaroa",
+        "director": "Christopher Nolan",
+        "duración": "173 min",
+        "actores": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
+        "sinopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+        "año": "2026",
+        "tmdb_id": 1368337
     }
 ]
