@@ -4,11 +4,6 @@
         "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-08",
-                "hora": "22:15",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-09",
                 "hora": "22:15",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103769&eventCode=117039"
@@ -33,11 +28,6 @@
         "cartel": "imagenes_peliculas/tmdb_jisgnenvk6jwnkzubi4pctxhh5t.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-08",
-                "hora": "21:40",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-09",
                 "hora": "21:40",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103763&eventCode=112469"
@@ -61,11 +51,6 @@
         "título": "Wild Horse Nine",
         "cartel": "imagenes_peliculas/tmdb_bldrhn76oinyielv1qw3tfdkqc8.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-08",
-                "hora": "22:15",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-09",
                 "hora": "22:15",
@@ -125,14 +110,28 @@
         "nota": "KLASIKOAK 2026"
     },
     {
+        "título": "La Pietà",
+        "cartel": "imagenes_peliculas/tmdb_tiahegxollexqntrvd47wbvvyhg.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-09",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=92313&eventCode=113903"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Rafa Molés, Pepe Andreu",
+        "duración": "82 min",
+        "actores": "Ragnar Axelsson, Ingvar E. Sigurðsson",
+        "sinopsis": "Hace más de un siglo, Flosi Björnsson y sus ocho hermanos se aislaron al pie del Vatnajökull, el glaciar más grande de Islandia. Ninguno de ellos se casó ni tuvo hijos. Consagraron sus vidas al glaciar mucho antes de que nadie hablara de su deshielo.  Como el esqueleto de una ballena varado en la orilla, su granja ha permanecido sellada hasta ahora. El fotógrafo Ragnar Axelsson regresa al lugar donde pasó los veranos de su infancia. Al abrir las puertas de la granja, la voz de Flosi resuena una vez más, llamando invisiblemente a otros peregrinos que acuden al glaciar. Su crujido compone un réquiem. Un inmenso manto blanco cubre la piel del glaciar, como un sudario sobre el cuerpo de un hijo moribundo.",
+        "año": "2026",
+        "tmdb_id": 1648662,
+        "nota": "Doc del mes"
+    },
+    {
         "título": "Fatherland",
         "cartel": "imagenes_peliculas/tmdb_mb1lrvrscumvg9mapktjlu58czc.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-08",
-                "hora": "19:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-09",
                 "hora": "19:30",
@@ -158,11 +157,6 @@
         "cartel": "imagenes_peliculas/tmdb_yjijhyc3jkpp9lijvrsxwxtbzlo.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-08",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-09",
                 "hora": "21:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93859&eventCode=111467"
@@ -187,11 +181,6 @@
         "cartel": "imagenes_peliculas/tmdb_3myauziqdqnraxpqka4zk5z163s.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-08",
-                "hora": "19:00",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-09",
                 "hora": "19:00",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93861&eventCode=116223"
@@ -210,25 +199,6 @@
         "año": "2026",
         "tmdb_id": 1176962,
         "nota": null
-    },
-    {
-        "título": "La Pietà",
-        "cartel": "imagenes_peliculas/tmdb_tiahegxollexqntrvd47wbvvyhg.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-09",
-                "hora": "19:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=92313&eventCode=113903"
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "Rafa Molés, Pepe Andreu",
-        "duración": "82 min",
-        "actores": "Ragnar Axelsson, Ingvar E. Sigurðsson",
-        "sinopsis": "Hace más de un siglo, Flosi Björnsson y sus ocho hermanos se aislaron al pie del Vatnajökull, el glaciar más grande de Islandia. Ninguno de ellos se casó ni tuvo hijos. Consagraron sus vidas al glaciar mucho antes de que nadie hablara de su deshielo.  Como el esqueleto de una ballena varado en la orilla, su granja ha permanecido sellada hasta ahora. El fotógrafo Ragnar Axelsson regresa al lugar donde pasó los veranos de su infancia. Al abrir las puertas de la granja, la voz de Flosi resuena una vez más, llamando invisiblemente a otros peregrinos que acuden al glaciar. Su crujido compone un réquiem. Un inmenso manto blanco cubre la piel del glaciar, como un sudario sobre el cuerpo de un hijo moribundo.",
-        "año": "2026",
-        "tmdb_id": 1648662,
-        "nota": "Doc del mes"
     },
     {
         "título": "Ghost, el final de la noche",
@@ -330,11 +300,6 @@
         "cartel": "imagenes_peliculas/tmdb_v1uxezjhhak3ual6iu4qu73t1ha.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-08",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-09",
                 "hora": "17:00",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231258&eventCode=57916"
@@ -359,11 +324,6 @@
         "cartel": "imagenes_peliculas/tmdb_v2nn1tmk3ifuieyawa3ukkcsouq.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-08",
-                "hora": "17:00",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-09",
                 "hora": "20:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231257&eventCode=78320"
@@ -387,11 +347,6 @@
         "título": "Spider-Man: Brand New Brand New Day",
         "cartel": "imagenes_peliculas/tmdb_tluwrna7k0xfttdkdlykx1koscj.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-08",
-                "hora": "21:40",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-09",
                 "hora": "21:40",
