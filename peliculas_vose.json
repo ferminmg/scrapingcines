@@ -6,7 +6,7 @@
             {
                 "fecha": "2026-12-10",
                 "hora": "19:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=102609&eventCode=114656"
+                "enlace_entradas": ""
             }
         ],
         "cine": "Golem Baiona",
@@ -177,6 +177,16 @@
                 "fecha": "2026-12-18",
                 "hora": "21:40",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103942&eventCode=105135"
+            },
+            {
+                "fecha": "2026-12-19",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103948&eventCode=105135"
+            },
+            {
+                "fecha": "2026-12-20",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103954&eventCode=105135"
             }
         ],
         "cine": "Golem Baiona",
@@ -196,6 +206,16 @@
                 "fecha": "2026-12-18",
                 "hora": "21:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103945&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-19",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103951&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-20",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103957&eventCode=105167"
             }
         ],
         "cine": "Golem Baiona",
@@ -205,55 +225,6 @@
         "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
         "año": "2026",
         "tmdb_id": 1170608,
-        "nota": null
-    },
-    {
-        "título": "Fatherland",
-        "cartel": "imagenes_peliculas/tmdb_mb1lrvrscumvg9mapktjlu58czc.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-10",
-                "hora": "19:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93850&eventCode=114536"
-            },
-            {
-                "fecha": "2026-12-11",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93896&eventCode=114536"
-            },
-            {
-                "fecha": "2026-12-12",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93911&eventCode=114536"
-            },
-            {
-                "fecha": "2026-12-13",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93926&eventCode=114536"
-            },
-            {
-                "fecha": "2026-12-14",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93967&eventCode=114536"
-            },
-            {
-                "fecha": "2026-12-15",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93940&eventCode=114536"
-            },
-            {
-                "fecha": "2026-12-16",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93970&eventCode=114536"
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "Paweł Pawlikowski",
-        "duración": "82 min",
-        "actores": "Sandra Hüller, Hanns Zischler, August Diehl, Anna Madeley, Devid Striesow",
-        "sinopsis": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
-        "año": "2026",
-        "tmdb_id": 1437696,
         "nota": null
     },
     {
@@ -282,7 +253,7 @@
             {
                 "fecha": "2026-12-10",
                 "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93844&eventCode=116223"
+                "enlace_entradas": ""
             }
         ],
         "cine": "Golem Yamaguchi",
@@ -380,6 +351,50 @@
         "sinopsis": "Tras doce años alejada de las pantallas, una célebre actriz coreana regresa al cine animada por su hija. Con motivo del estreno de su próxima película, dirigida por un cineasta independiente, tres periodistas se reúnen con ella para hablar de su carrera y de su vida personal. Por la tarde, en su clase de interpretación, su profesora le pide que recree aquellas entrevistas. Sin embargo, es incapaz de recordarlas.",
         "año": null,
         "tmdb_id": null,
+        "nota": null
+    },
+    {
+        "título": "Fatherland",
+        "cartel": "imagenes_peliculas/tmdb_mb1lrvrscumvg9mapktjlu58czc.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-11",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93896&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-12",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93911&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-13",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93926&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-14",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93967&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-15",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93940&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-16",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93970&eventCode=114536"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Paweł Pawlikowski",
+        "duración": "82 min",
+        "actores": "Sandra Hüller, Hanns Zischler, August Diehl, Anna Madeley, Devid Striesow",
+        "sinopsis": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
+        "año": "2026",
+        "tmdb_id": 1437696,
         "nota": null
     },
     {
@@ -484,7 +499,7 @@
             {
                 "fecha": "2026-12-10",
                 "hora": "20:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231295&eventCode=57916"
+                "enlace_entradas": ""
             }
         ],
         "cine": "Golem La Morea",
