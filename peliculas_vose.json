@@ -56,6 +56,11 @@
                 "fecha": "2026-12-16",
                 "hora": "19:45",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103920&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-17",
+                "hora": "19:45",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103934&eventCode=117039"
             }
         ],
         "cine": "Golem Baiona",
@@ -124,6 +129,11 @@
                 "fecha": "2026-12-16",
                 "hora": "22:15",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103925&eventCode=112974"
+            },
+            {
+                "fecha": "2026-12-17",
+                "hora": "22:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103935&eventCode=112974"
             }
         ],
         "cine": "Golem Baiona",
@@ -153,6 +163,49 @@
         "año": "1974",
         "tmdb_id": 5121,
         "nota": "KLASIKOAK 2026"
+    },
+    {
+        "título": "Vengadores: Doomsday",
+        "cartel": "imagenes_peliculas/tmdb_7bqczumnjz8iwxnp9yrmlkfi8od.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-17",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103930&eventCode=105135"
+            },
+            {
+                "fecha": "2026-12-18",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103942&eventCode=105135"
+            }
+        ],
+        "cine": "Golem Baiona",
+        "director": "Joe Russo, Anthony Russo",
+        "duración": "165 min",
+        "actores": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
+        "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+        "año": "2026",
+        "tmdb_id": 1003596,
+        "nota": null
+    },
+    {
+        "título": "Dune: Parte Tres",
+        "cartel": "imagenes_peliculas/tmdb_uj4eugmfnac4chbvetrz04mxzka.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-18",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103945&eventCode=105167"
+            }
+        ],
+        "cine": "Golem Baiona",
+        "director": "Denis Villeneuve",
+        "duración": "150 min",
+        "actores": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
+        "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+        "año": "2026",
+        "tmdb_id": 1170608,
+        "nota": null
     },
     {
         "título": "Fatherland",
@@ -450,7 +503,7 @@
             {
                 "fecha": "2026-12-10",
                 "hora": "17:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231294&eventCode=78320"
+                "enlace_entradas": ""
             }
         ],
         "cine": "Golem La Morea",
