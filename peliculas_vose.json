@@ -4,11 +4,6 @@
         "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-12",
-                "hora": "19:45",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-13",
                 "hora": "19:45",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103868&eventCode=117039"
@@ -47,11 +42,6 @@
         "título": "Wild Horse Nine",
         "cartel": "imagenes_peliculas/tmdb_bldrhn76oinyielv1qw3tfdkqc8.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-12",
-                "hora": "22:15",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-13",
                 "hora": "22:15",
@@ -174,11 +164,6 @@
         "cartel": "imagenes_peliculas/tmdb_r7bplduvv1q8npz4ddl6gini0wk.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-12",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-13",
                 "hora": "21:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93917&eventCode=116196"
@@ -213,11 +198,6 @@
         "cartel": "imagenes_peliculas/179499283813645.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-12",
-                "hora": "18:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-13",
                 "hora": "18:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93922&eventCode=116569"
@@ -251,11 +231,6 @@
         "título": "Fatherland",
         "cartel": "imagenes_peliculas/tmdb_mb1lrvrscumvg9mapktjlu58czc.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-12",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-13",
                 "hora": "21:30",
@@ -386,11 +361,6 @@
         "cartel": "imagenes_peliculas/tmdb_wlszhzbki2lwyks1urjhyfi8cpq.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-12",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-13",
                 "hora": "20:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231384&eventCode=100228"
@@ -424,11 +394,6 @@
         "título": "Los Juegos del Hambre: Amanecer en la Cosecha",
         "cartel": "imagenes_peliculas/tmdb_jisgnenvk6jwnkzubi4pctxhh5t.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-12",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-13",
                 "hora": "21:30",
@@ -621,26 +586,5 @@
         "año": "2026",
         "tmdb_id": 1003596,
         "nota": null
-    },
-    {
-        "título": "Valor sentimental",
-        "cartel": "imagenes_manuales/tmdb_s4a3hptmws0mnlen0bnbrix5q3g.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-12",
-                "hora": "18:00",
-                "enlace_entradas": "",
-                "cine": "Casa de la Juventud",
-                "nota": "CineTag · Con coloquio · Entrada libre"
-            }
-        ],
-        "cine": "Casa de la Juventud",
-        "director": "Joachim Trier",
-        "duración": "133 min",
-        "actores": "Renate Reinsve, Stellan Skarsgård, Inga Ibsdotter Lilleaas, Elle Fanning, Anders Danielsen Lie",
-        "sinopsis": "Una exploración íntima y conmovedora de la familia, los recuerdos y el poder reconciliador del arte.",
-        "año": "2025",
-        "tmdb_id": "1124566",
-        "fuente": "manual"
     }
 ]
