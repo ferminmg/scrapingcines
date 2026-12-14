@@ -4,11 +4,6 @@
         "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-13",
-                "hora": "19:45",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-14",
                 "hora": "19:45",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103885&eventCode=117039"
@@ -42,11 +37,6 @@
         "título": "Wild Horse Nine",
         "cartel": "imagenes_peliculas/tmdb_bldrhn76oinyielv1qw3tfdkqc8.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-13",
-                "hora": "22:15",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-14",
                 "hora": "22:15",
@@ -160,14 +150,28 @@
         "nota": null
     },
     {
+        "título": "Ghost, el final de la noche",
+        "cartel": "imagenes_peliculas/1796223892.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-14",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93884&eventCode=129558"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Shingo Natsume",
+        "duración": "110 min",
+        "actores": "ANIMACIÓN",
+        "sinopsis": "/ Sinopsi: En un futuro cercano, la humanidad ha alcanzado una sociedad en la que el trabajo ya no es necesario. Sin embargo, detrás de esa aparente utopía se esconde un mundo marcado por el vacío existencial y la pérdida de propósito. Nike, una joven de 15 años, comienza a cuestionar esa realidad y busca descubrir qué significa vivir de verdad. Su encuentro con Masu la llevará a emprender un viaje de descubrimiento personal en el que tendrá que enfrentarse a sus propios sentimientos, a la soledad y al significado de la existencia. Comentario / Komentario: Ghost – End of Night se presenta como una propuesta intimista y filosófica de ciencia ficción que va más allá de los convencionalismos del anime. A través de un futuro aparentemente perfecto, en el que el trabajo ya no es necesario y las personas se clasifican en función de su utilidad para la sociedad, la película plantea cuestiones sobre la libertad individual, la soledad, la identidad y la búsqueda de sentido a la existencia. Su historia combina una atmósfera inquietante, una sensibilidad poética y una reflexión sobre aquello que realmente nos hace humanos.",
+        "año": null,
+        "tmdb_id": null,
+        "nota": "FAN 2026"
+    },
+    {
         "título": "Cartas de Estado",
         "cartel": "imagenes_peliculas/tmdb_r7bplduvv1q8npz4ddl6gini0wk.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-13",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-14",
                 "hora": "21:30",
@@ -198,11 +202,6 @@
         "cartel": "imagenes_peliculas/179499283813645.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-13",
-                "hora": "18:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-14",
                 "hora": "18:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93958&eventCode=116569"
@@ -232,11 +231,6 @@
         "cartel": "imagenes_peliculas/tmdb_mb1lrvrscumvg9mapktjlu58czc.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-13",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-14",
                 "hora": "21:40",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93967&eventCode=114536"
@@ -260,25 +254,6 @@
         "año": "2026",
         "tmdb_id": 1437696,
         "nota": null
-    },
-    {
-        "título": "Ghost, el final de la noche",
-        "cartel": "imagenes_peliculas/1796223892.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-14",
-                "hora": "19:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93884&eventCode=129558"
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "Shingo Natsume",
-        "duración": "110 min",
-        "actores": "ANIMACIÓN",
-        "sinopsis": "/ Sinopsi: En un futuro cercano, la humanidad ha alcanzado una sociedad en la que el trabajo ya no es necesario. Sin embargo, detrás de esa aparente utopía se esconde un mundo marcado por el vacío existencial y la pérdida de propósito. Nike, una joven de 15 años, comienza a cuestionar esa realidad y busca descubrir qué significa vivir de verdad. Su encuentro con Masu la llevará a emprender un viaje de descubrimiento personal en el que tendrá que enfrentarse a sus propios sentimientos, a la soledad y al significado de la existencia. Comentario / Komentario: Ghost – End of Night se presenta como una propuesta intimista y filosófica de ciencia ficción que va más allá de los convencionalismos del anime. A través de un futuro aparentemente perfecto, en el que el trabajo ya no es necesario y las personas se clasifican en función de su utilidad para la sociedad, la película plantea cuestiones sobre la libertad individual, la soledad, la identidad y la búsqueda de sentido a la existencia. Su historia combina una atmósfera inquietante, una sensibilidad poética y una reflexión sobre aquello que realmente nos hace humanos.",
-        "año": null,
-        "tmdb_id": null,
-        "nota": "FAN 2026"
     },
     {
         "título": "Puella Magi Madoka Magica. La noche de Walpurgis: el ascenso",
@@ -361,11 +336,6 @@
         "cartel": "imagenes_peliculas/tmdb_wlszhzbki2lwyks1urjhyfi8cpq.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-13",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-14",
                 "hora": "20:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231425&eventCode=100228"
@@ -394,11 +364,6 @@
         "título": "Los Juegos del Hambre: Amanecer en la Cosecha",
         "cartel": "imagenes_peliculas/tmdb_jisgnenvk6jwnkzubi4pctxhh5t.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-13",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-14",
                 "hora": "21:30",
