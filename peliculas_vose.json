@@ -6,7 +6,7 @@
             {
                 "fecha": "2026-12-15",
                 "hora": "19:45",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103903&eventCode=117039"
+                "enlace_entradas": ""
             },
             {
                 "fecha": "2026-12-16",
@@ -196,7 +196,7 @@
             {
                 "fecha": "2026-12-15",
                 "hora": "19:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93875&eventCode=129559"
+                "enlace_entradas": ""
             }
         ],
         "cine": "Golem Yamaguchi",
@@ -244,7 +244,7 @@
             {
                 "fecha": "2026-12-15",
                 "hora": "18:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93931&eventCode=116569"
+                "enlace_entradas": ""
             },
             {
                 "fecha": "2026-12-16",
@@ -284,6 +284,31 @@
                 "fecha": "2026-12-17",
                 "hora": "21:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93984&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-18",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93994&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-19",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94008&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-20",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94022&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-22",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94036&eventCode=114536"
+            },
+            {
+                "fecha": "2026-12-23",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94050&eventCode=114536"
             }
         ],
         "cine": "Golem Yamaguchi",
@@ -353,13 +378,57 @@
         "nota": "FAN 2026"
     },
     {
+        "título": "Club Kid",
+        "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-18",
+                "hora": "19:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93986&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-19",
+                "hora": "19:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94000&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-20",
+                "hora": "19:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94014&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-21",
+                "hora": "19:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94056&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-22",
+                "hora": "19:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94028&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-23",
+                "hora": "19:15",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94042&eventCode=117039"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Jordan Firstman",
+        "duración": "122 min",
+        "actores": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell-Baptiste",
+        "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
+        "año": "2026",
+        "tmdb_id": 1585239,
+        "nota": null
+    },
+    {
         "título": "Dune: Parte Tres",
         "cartel": "imagenes_peliculas/tmdb_uj4eugmfnac4chbvetrz04mxzka.jpg",
         "horarios": [
             {
                 "fecha": "2026-12-15",
                 "hora": "20:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=230766&eventCode=105167"
+                "enlace_entradas": ""
             },
             {
                 "fecha": "2026-12-18",
@@ -375,6 +444,21 @@
                 "fecha": "2026-12-19",
                 "hora": "18:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231514&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-19",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231515&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-20",
+                "hora": "18:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231518&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-20",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231519&eventCode=105167"
             },
             {
                 "fecha": "2026-12-21",
@@ -405,6 +489,11 @@
                 "fecha": "2026-12-23",
                 "hora": "21:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231555&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-24",
+                "hora": "17:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231723&eventCode=105167"
             }
         ],
         "cine": "Golem La Morea",
@@ -423,7 +512,7 @@
             {
                 "fecha": "2026-12-15",
                 "hora": "20:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231482&eventCode=100228"
+                "enlace_entradas": ""
             },
             {
                 "fecha": "2026-12-16",
@@ -447,7 +536,7 @@
             {
                 "fecha": "2026-12-15",
                 "hora": "20:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231489&eventCode=112469"
+                "enlace_entradas": ""
             },
             {
                 "fecha": "2026-12-16",
@@ -542,6 +631,11 @@
                 "fecha": "2026-12-23",
                 "hora": "20:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231553&eventCode=105135"
+            },
+            {
+                "fecha": "2026-12-24",
+                "hora": "17:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231718&eventCode=105135"
             }
         ],
         "cine": "Golem La Morea",
