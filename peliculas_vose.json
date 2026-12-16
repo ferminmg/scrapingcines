@@ -4,11 +4,6 @@
         "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-15",
-                "hora": "19:45",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-16",
                 "hora": "19:45",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=103920&eventCode=117039"
@@ -185,33 +180,28 @@
         "nota": null
     },
     {
-        "título": "Puella Magi Madoka Magica. La noche de Walpurgis: el ascenso",
-        "cartel": "imagenes_peliculas/1796223612.jpg",
+        "título": "Suzume",
+        "cartel": "imagenes_peliculas/tmdb_j61glmo7nwcnwhnel0lht4nvgch.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-15",
+                "fecha": "2026-12-16",
                 "hora": "19:30",
-                "enlace_entradas": ""
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93876&eventCode=129561"
             }
         ],
         "cine": "Golem Yamaguchi",
-        "director": "Akiyuki Shimboh",
-        "duración": "120 min",
-        "actores": "ANIMACIÓN",
-        "sinopsis": "/ Sinopsi: La historia continúa después de los acontecimientos de Rebellion, cuando Homura Akemi ha cambiado la realidad para poder vivir en un mundo donde Madoka y sus amigas llevan una vida aparentemente normal. Sin embargo, la tranquilidad comienza a romperse cuando aparecen nuevas amenazas relacionadas con la poderosa bruja Walpurgisnacht. Homura tendrá que enfrentarse a las consecuencias de sus decisiones y descubrir hasta dónde está dispuesta a llegar para proteger a Madoka. Mientras tanto, el destino de las chicas mágicas vuelve a ponerse en peligro, dando comienzo a una nueva batalla llena de misterio, magia y emociones. Comentario / Komentario: Puella Magi Madoka Magica es una serie que subvierte con audacia el universo aparentemente inocente de las chicas mágicas para construir un relato oscuro, inquietante y profundamente melancólico. Akiyuki Shinbo, desde la dirección, imprime a la historia una personalidad visual inconfundible, con imágenes oníricas y escenarios de gran fuerza expresiva. El guion de Gen Urobuchi convierte los sueños de heroísmo en una reflexión sobre el sacrificio, la desesperación y el precio de los deseos. Una pequeña joya del anime que esconde mucho más de lo que promete su apariencia.",
-        "año": null,
-        "tmdb_id": null,
+        "director": "Makoto Shinkai",
+        "duración": "121 min",
+        "actores": "Nanoka Hara, 松村北斗, 深津絵里, Shōta Sometani, Sairi Ito",
+        "sinopsis": "Suzume, una joven chica de diecisiete años que vive en un pueblo tranquilo en la región de Kyushu, en el suroeste de Japón. La historia comienza cuando Suzume conoce a un misterioso joven que busca una 'puerta'. Los dos viajan juntos y encuentran una puerta vieja en una casa abandonada en las montañas. Como si algo tirara de ella, Suzume extiende su mano hacia la puerta, lo que comienza una serie de eventos desafortunados en todo Japón.",
+        "año": "2022",
+        "tmdb_id": 916224,
         "nota": "FAN 2026"
     },
     {
         "título": "Cartas de Estado",
         "cartel": "imagenes_peliculas/tmdb_r7bplduvv1q8npz4ddl6gini0wk.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-15",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-16",
                 "hora": "21:30",
@@ -237,11 +227,6 @@
         "cartel": "imagenes_peliculas/179499283813645.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-15",
-                "hora": "18:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-16",
                 "hora": "18:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93951&eventCode=116569"
@@ -265,11 +250,6 @@
         "título": "Fatherland",
         "cartel": "imagenes_peliculas/tmdb_mb1lrvrscumvg9mapktjlu58czc.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-15",
-                "hora": "21:40",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-16",
                 "hora": "21:40",
@@ -314,25 +294,6 @@
         "año": "2026",
         "tmdb_id": 1437696,
         "nota": null
-    },
-    {
-        "título": "Suzume",
-        "cartel": "imagenes_peliculas/tmdb_j61glmo7nwcnwhnel0lht4nvgch.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-16",
-                "hora": "19:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=93876&eventCode=129561"
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "Makoto Shinkai",
-        "duración": "121 min",
-        "actores": "Nanoka Hara, 松村北斗, 深津絵里, Shōta Sometani, Sairi Ito",
-        "sinopsis": "Suzume, una joven chica de diecisiete años que vive en un pueblo tranquilo en la región de Kyushu, en el suroeste de Japón. La historia comienza cuando Suzume conoce a un misterioso joven que busca una 'puerta'. Los dos viajan juntos y encuentran una puerta vieja en una casa abandonada en las montañas. Como si algo tirara de ella, Suzume extiende su mano hacia la puerta, lo que comienza una serie de eventos desafortunados en todo Japón.",
-        "año": "2022",
-        "tmdb_id": 916224,
-        "nota": "FAN 2026"
     },
     {
         "título": "Paprika, detective de los sueños",
@@ -417,98 +378,9 @@
         "nota": null
     },
     {
-        "título": "Dune: Parte Tres",
-        "cartel": "imagenes_peliculas/tmdb_uj4eugmfnac4chbvetrz04mxzka.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-15",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2026-12-18",
-                "hora": "18:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231510&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-18",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231511&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-19",
-                "hora": "18:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231514&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-19",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231515&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-20",
-                "hora": "18:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231518&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-20",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231519&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-21",
-                "hora": "18:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231530&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-21",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231531&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-22",
-                "hora": "18:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231542&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-22",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231543&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-23",
-                "hora": "18:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231554&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-23",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231555&eventCode=105167"
-            },
-            {
-                "fecha": "2026-12-24",
-                "hora": "17:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231723&eventCode=105167"
-            }
-        ],
-        "cine": "Golem La Morea",
-        "director": "Denis Villeneuve",
-        "duración": "150 min",
-        "actores": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
-        "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-        "año": "2026",
-        "tmdb_id": 1170608,
-        "nota": null
-    },
-    {
         "título": "La Odisea",
         "cartel": "imagenes_peliculas/tmdb_wlszhzbki2lwyks1urjhyfi8cpq.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-15",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-16",
                 "hora": "20:30",
@@ -528,11 +400,6 @@
         "título": "Los Juegos del Hambre: Amanecer en la Cosecha",
         "cartel": "imagenes_peliculas/tmdb_jisgnenvk6jwnkzubi4pctxhh5t.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-15",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-16",
                 "hora": "21:30",
@@ -640,6 +507,85 @@
         "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
         "año": "2026",
         "tmdb_id": 1003596,
+        "nota": null
+    },
+    {
+        "título": "Dune: Parte Tres",
+        "cartel": "imagenes_peliculas/tmdb_uj4eugmfnac4chbvetrz04mxzka.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-18",
+                "hora": "18:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231510&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-18",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231511&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-19",
+                "hora": "18:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231514&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-19",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231515&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-20",
+                "hora": "18:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231518&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-20",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231519&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-21",
+                "hora": "18:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231530&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-21",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231531&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-22",
+                "hora": "18:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231542&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-22",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231543&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-23",
+                "hora": "18:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231554&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-23",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231555&eventCode=105167"
+            },
+            {
+                "fecha": "2026-12-24",
+                "hora": "17:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=3&perfCode=231723&eventCode=105167"
+            }
+        ],
+        "cine": "Golem La Morea",
+        "director": "Denis Villeneuve",
+        "duración": "150 min",
+        "actores": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
+        "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+        "año": "2026",
+        "tmdb_id": 1170608,
         "nota": null
     }
 ]
