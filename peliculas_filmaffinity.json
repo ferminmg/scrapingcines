@@ -5,11 +5,6 @@
         "horarios": [
             {
                 "fecha": "2026-12-17",
-                "hora": "19:35",
-                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=35770"
-            },
-            {
-                "fecha": "2026-12-17",
                 "hora": "22:00",
                 "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=35613"
             },
@@ -129,28 +124,5 @@
         "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
         "año": "2026",
         "tmdb_id": 1170608
-    },
-    {
-        "título": "Vengadores: Doomsday (Infinity Vision)",
-        "cartel": "imagenes_filmaffinity/tmdb_7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-17",
-                "hora": "17:15",
-                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday-infinity-vision&session=33810"
-            },
-            {
-                "fecha": "2026-12-17",
-                "hora": "19:00",
-                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday-infinity-vision&session=35761"
-            }
-        ],
-        "cine": "Yelmo Itaroa",
-        "director": "Joe Russo, Anthony Russo",
-        "duración": "165 min",
-        "actores": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
-        "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-        "año": "2026",
-        "tmdb_id": 1003596
     }
 ]
