@@ -1,0 +1,7 @@
+2026-12-17 10:10:33,531 - INFO - Iniciando proceso de scraping
+2026-12-17 10:10:53,709 - ERROR - No se pudo recuperar la crítica de DIOS MÍO, PERO ¿QUÉ NOS HAS HECHO?  de Philippe de Chauveron: HTTPSConnectionPool(host='ghostintheblog.com', port=443): Max retries exceeded with url: /wp-json/wp/v2/posts?after=2022-08-25T00%3A00%3A00&before=2022-08-27T23%3A59%3A59&_fields=date%2Clink%2Ctitle&per_page=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ghostintheblog.com', port=443) at 0x7f653e032d10>, 'Connection to ghostintheblog.com timed out. (connect timeout=20)'))
+2026-12-17 10:10:53,715 - INFO - Críticas reparadas: 0, sin poder reparar: 1
+2026-12-17 10:10:53,716 - INFO - Posts existentes encontrados: 2822
+2026-12-17 10:10:53,716 - INFO - Intentando obtener posts desde: https://ghostintheblog.com/
+2026-12-17 10:13:07,190 - ERROR - Error al obtener posts: HTTPSConnectionPool(host='ghostintheblog.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='ghostintheblog.com', port=443) at 0x7f653d304c10>, 'Connection to ghostintheblog.com timed out. (connect timeout=None)'))
+2026-12-17 10:13:07,190 - INFO - Proceso completado. Posts nuevos guardados: 0
