@@ -1,311 +1,5 @@
 [
   {
-    "id": 1003596,
-    "tmdb_id": 1003596,
-    "título": "Vengadores: Doomsday",
-    "título_original": "Avengers: Doomsday",
-    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-    "poster_path": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-    "poster_local": "imagenes_estrenos/Vengadores__Doomsday_7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-    "backdrop_path": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-    "backdrop_local": "imagenes_estrenos/Vengadores__Doomsday_backdrop_rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-    "fecha_estreno": "2026-12-17T00:00:00.000Z",
-    "duración": "165 min",
-    "director": "Joe Russo, Anthony Russo",
-    "directores": [
-      {
-        "name": "Joe Russo",
-        "id": 19272
-      },
-      {
-        "name": "Anthony Russo",
-        "id": 19271
-      }
-    ],
-    "actores": [
-      {
-        "name": "Robert Downey Jr.",
-        "id": 3223,
-        "character": "Victor von Doom  / Doctor Doom",
-        "profile_path": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg"
-      },
-      {
-        "name": "Chris Evans",
-        "id": 16828,
-        "character": "Steve Rogers",
-        "profile_path": "/3bOGNsHlrswhyW79uvIHH1V43JI.jpg"
-      },
-      {
-        "name": "Chris Hemsworth",
-        "id": 74568,
-        "character": "Thor",
-        "profile_path": "/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
-      },
-      {
-        "name": "Pedro Pascal",
-        "id": 1253360,
-        "character": "Reed Richards / Mister Fantastic",
-        "profile_path": "/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
-      },
-      {
-        "name": "Paul Rudd",
-        "id": 22226,
-        "character": "Scott Lang / Ant-Man",
-        "profile_path": "/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg"
-      }
-    ],
-    "géneros": [
-      {
-        "id": 878,
-        "name": "Ciencia ficción"
-      },
-      {
-        "id": 28,
-        "name": "Acción"
-      },
-      {
-        "id": 12,
-        "name": "Aventura"
-      }
-    ],
-    "popularidad": 771.7777,
-    "puntuación": 7.424,
-    "votos": 46,
-    "adulto": false,
-    "video": false,
-    "año": "2026",
-    "imágenes": {
-      "backdrops": [
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-          "vote_average": 6.312,
-          "vote_count": 8,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-          "vote_average": 6.13,
-          "vote_count": 27,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "vote_average": 5.98,
-          "vote_count": 26,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-          "vote_average": 5.778,
-          "vote_count": 28,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.777,
-          "height": 1221,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-          "vote_average": 5.616,
-          "vote_count": 26,
-          "width": 2170
-        }
-      ],
-      "posters": [
-        {
-          "aspect_ratio": 0.667,
-          "height": 3000,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/5lqTP2YmjHA7O7TxDrkxo3eUKxo.jpg",
-          "vote_average": 8.362,
-          "vote_count": 6,
-          "width": 2000
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 3000,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/sKtKn660vapCgngdjj1f3mPZbnQ.jpg",
-          "vote_average": 8.034,
-          "vote_count": 5,
-          "width": 2000
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 3000,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/zhYu1P6AloNRVYS6O89sEEpruy1.jpg",
-          "vote_average": 8.034,
-          "vote_count": 5,
-          "width": 2000
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 3000,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/5pOEr3ypuPhrXACdeesHj01VAM8.jpg",
-          "vote_average": 6.722,
-          "vote_count": 9,
-          "width": 2000
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 1610,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-          "vote_average": 4.63,
-          "vote_count": 23,
-          "width": 1074
-        }
-      ]
-    },
-    "última_actualización": "2026-12-15 22:12:35"
-  },
-  {
-    "id": 1717243,
-    "tmdb_id": 1717243,
-    "título": "Cowboy de Ojitos Tristes",
-    "título_original": "Cowboy de Ojitos Tristes",
-    "sinopsis": "Tras perder a su amada en un accidente ferroviario, un melancólico cowboy roba un coche y conduce hasta lugar de la tragedia, un remoto páramo. Al llegar descubre a una misteriosa cowgirl escondida en el maletero.",
-    "poster_path": "/gqDBjXV3RqulDHL1r81JHJzyevO.jpg",
-    "poster_local": "imagenes_estrenos/Cowboy_de_Ojitos_Tristes_gqDBjXV3RqulDHL1r81JHJzyevO.jpg",
-    "backdrop_path": "/mrMRywM8B1oQeumWLz8fUF4X53g.jpg",
-    "backdrop_local": "imagenes_estrenos/Cowboy_de_Ojitos_Tristes_backdrop_mrMRywM8B1oQeumWLz8fUF4X53g.jpg",
-    "fecha_estreno": "2026-12-17T00:00:00.000Z",
-    "duración": "17 min",
-    "director": "Gorka Goikoetxea",
-    "directores": [
-      {
-        "name": "Gorka Goikoetxea",
-        "id": 4081590
-      }
-    ],
-    "actores": [
-      {
-        "name": "Adrián Doré",
-        "id": 5943649,
-        "character": "El Cowboy",
-        "profile_path": "/jwCqi9aM6b6P9dn3yjjMpdxtcWC.jpg"
-      },
-      {
-        "name": "Luna Collado",
-        "id": 6295385,
-        "character": "La Cowgirl",
-        "profile_path": "/qZjQ74FJK0tpMkktAUST9MXae8G.jpg"
-      },
-      {
-        "name": "Alicia Bravo",
-        "id": 6336588,
-        "character": "La Amada",
-        "profile_path": "/h5DjGkEh2B78wWgMQv9M7PedGtn.jpg"
-      }
-    ],
-    "géneros": [
-      {
-        "id": 18,
-        "name": "Drama"
-      },
-      {
-        "id": 10749,
-        "name": "Romance"
-      }
-    ],
-    "popularidad": 0.5045,
-    "puntuación": 0.0,
-    "votos": 0,
-    "adulto": false,
-    "video": false,
-    "año": "2026",
-    "imágenes": {
-      "backdrops": [
-        {
-          "aspect_ratio": 1.777,
-          "height": 1824,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/mrMRywM8B1oQeumWLz8fUF4X53g.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 3242
-        }
-      ],
-      "posters": [
-        {
-          "aspect_ratio": 0.707,
-          "height": 2244,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/gqDBjXV3RqulDHL1r81JHJzyevO.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 1587
-        },
-        {
-          "aspect_ratio": 0.707,
-          "height": 2245,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/k5lreYXs3zVWZwZ77tbHHCDIiG1.jpg",
-          "vote_average": 0.166,
-          "vote_count": 1,
-          "width": 1587
-        },
-        {
-          "aspect_ratio": 0.707,
-          "height": 2245,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/4ZtiroYCcodmr2duuge8RUkrIKv.jpg",
-          "vote_average": 0.166,
-          "vote_count": 1,
-          "width": 1587
-        },
-        {
-          "aspect_ratio": 0.707,
-          "height": 2245,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/4IlbikF2lACsouWVNpZeFuVNzpr.jpg",
-          "vote_average": 0.166,
-          "vote_count": 1,
-          "width": 1587
-        },
-        {
-          "aspect_ratio": 0.707,
-          "height": 2245,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/sIrJpUJVblMoOAHtVo9xbLswy0v.jpg",
-          "vote_average": 0.166,
-          "vote_count": 1,
-          "width": 1587
-        }
-      ]
-    },
-    "última_actualización": "2026-12-15 22:12:38"
-  },
-  {
     "id": 1170608,
     "tmdb_id": 1170608,
     "título": "Dune: Parte tres",
@@ -1276,9 +970,9 @@
         "name": "Documental"
       }
     ],
-    "popularidad": 69.3832,
-    "puntuación": 8.3,
-    "votos": 565,
+    "popularidad": 65.2998,
+    "puntuación": 8.338,
+    "votos": 568,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -1388,7 +1082,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:45"
+    "última_actualización": "2026-12-18 10:11:30"
   },
   {
     "id": 1260649,
@@ -1396,7 +1090,7 @@
     "título": "Jumanji: Mundo abierto",
     "título_original": "Jumanji: Open World",
     "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
-    "poster_path": "/r4C2q6ejnjGmi55WEZtHSFqwFE.jpg",
+    "poster_path": "/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
     "poster_local": "imagenes_estrenos/Jumanji__Mundo_abierto_r4C2q6ejnjGmi55WEZtHSFqwFE.jpg",
     "backdrop_path": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
     "backdrop_local": "imagenes_estrenos/Jumanji__Mundo_abierto_backdrop_vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
@@ -1455,9 +1149,9 @@
         "name": "Fantasía"
       }
     ],
-    "popularidad": 30.9349,
-    "puntuación": 0.0,
-    "votos": 0,
+    "popularidad": 36.4111,
+    "puntuación": 6.0,
+    "votos": 1,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -1469,18 +1163,8 @@
           "iso_3166_1": null,
           "iso_639_1": null,
           "file_path": "/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 1920
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 1080,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
+          "vote_average": 2.278,
+          "vote_count": 3,
           "width": 1920
         },
         {
@@ -1489,9 +1173,19 @@
           "iso_3166_1": null,
           "iso_639_1": null,
           "file_path": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
+          "vote_average": 2.278,
+          "vote_count": 3,
           "width": 2460
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
+          "vote_average": 1.75,
+          "vote_count": 2,
+          "width": 1920
         },
         {
           "aspect_ratio": 1.778,
@@ -1499,8 +1193,8 @@
           "iso_3166_1": null,
           "iso_639_1": null,
           "file_path": "/y959Geigvoqahys9jBEs05aPLC0.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
+          "vote_average": 1.75,
+          "vote_count": 2,
           "width": 2000
         },
         {
@@ -1509,8 +1203,8 @@
           "iso_3166_1": null,
           "iso_639_1": null,
           "file_path": "/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg",
-          "vote_average": 1.75,
-          "vote_count": 2,
+          "vote_average": 1.222,
+          "vote_count": 3,
           "width": 1920
         }
       ],
@@ -1523,6 +1217,16 @@
           "file_path": "/fsMIlQ66wN9arZzV65njLE6Yk0T.jpg",
           "vote_average": 3.334,
           "vote_count": 1,
+          "width": 2000
+        },
+        {
+          "aspect_ratio": 0.667,
+          "height": 3000,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+          "vote_average": 3.334,
+          "vote_count": 2,
           "width": 2000
         },
         {
@@ -1554,20 +1258,564 @@
           "vote_average": 1.75,
           "vote_count": 2,
           "width": 2000
+        }
+      ]
+    },
+    "última_actualización": "2026-12-18 10:11:30"
+  },
+  {
+    "id": 1499546,
+    "tmdb_id": 1499546,
+    "título": "Sucederá esta noche",
+    "título_original": "Succederà questa notte",
+    "sinopsis": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
+    "poster_path": "/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
+    "poster_local": "imagenes_estrenos/Suceder__esta_noche_z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+    "backdrop_path": "/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+    "backdrop_local": "imagenes_estrenos/Suceder__esta_noche_backdrop_psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+    "fecha_estreno": "2026-12-25T00:00:00.000Z",
+    "duración": "103 min",
+    "director": "Nanni Moretti",
+    "directores": [
+      {
+        "name": "Nanni Moretti",
+        "id": 69488
+      }
+    ],
+    "actores": [
+      {
+        "name": "Louis Garrel",
+        "id": 16269,
+        "character": "Matteo",
+        "profile_path": "/iKJ1SL0im6tJVnE777HNLX2kUeG.jpg"
+      },
+      {
+        "name": "Jasmine Trinca",
+        "id": 69489,
+        "character": "Greta",
+        "profile_path": "/zpwHVGrExns5NA83m72lawDu3n4.jpg"
+      },
+      {
+        "name": "Angela Finocchiaro",
+        "id": 59640,
+        "character": "Agnese",
+        "profile_path": "/4ZgMeXRcZOBDwDLmucIB9gUkslP.jpg"
+      },
+      {
+        "name": "Elena Lietti",
+        "id": 1570257,
+        "character": "Cristina",
+        "profile_path": "/bkf83iCwg7YL3uMGbFRT4QHxYNq.jpg"
+      },
+      {
+        "name": "Antonio De Matteo",
+        "id": 1328364,
+        "character": "Federico",
+        "profile_path": "/eu2tqbYcnJBFj3G3TALetKns2f1.jpg"
+      }
+    ],
+    "géneros": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 10749,
+        "name": "Romance"
+      },
+      {
+        "id": 35,
+        "name": "Comedia"
+      }
+    ],
+    "popularidad": 3.6416,
+    "puntuación": 6.389,
+    "votos": 45,
+    "adulto": false,
+    "video": false,
+    "año": "2026",
+    "imágenes": {
+      "backdrops": [
+        {
+          "aspect_ratio": 1.778,
+          "height": 1800,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
+          "vote_average": 3.334,
+          "vote_count": 1,
+          "width": 3200
+        },
+        {
+          "aspect_ratio": 1.777,
+          "height": 1688,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/tNDCZxSvfSlst71Gz03OxS3fCaW.jpg",
+          "vote_average": 1.75,
+          "vote_count": 2,
+          "width": 3000
+        }
+      ],
+      "posters": [
+        {
+          "aspect_ratio": 0.667,
+          "height": 3000,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 2000
+        }
+      ]
+    },
+    "última_actualización": "2026-12-18 10:11:32"
+  },
+  {
+    "id": 1157869,
+    "tmdb_id": 1157869,
+    "título": "Historias paralelas",
+    "título_original": "Histoires parallèles",
+    "sinopsis": "En busca de inspiración para su nueva novela, Sylvie espía a sus vecinos de enfrente. Cuando contrata al joven Adam para que la ayude con su rutina diaria, no imagina que él pondrá su vida y su obra patas arriba, hasta que la ficción que había imaginado supera la realidad de todos ellos.",
+    "poster_path": "/skVHP9WjL0N7urDMJGXev2RwoK8.jpg",
+    "poster_local": "imagenes_estrenos/Historias_paralelas_skVHP9WjL0N7urDMJGXev2RwoK8.jpg",
+    "backdrop_path": "/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
+    "backdrop_local": "imagenes_estrenos/Historias_paralelas_backdrop_mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
+    "fecha_estreno": "2026-12-25T00:00:00.000Z",
+    "duración": "139 min",
+    "director": "Asghar Farhadi",
+    "directores": [
+      {
+        "name": "Asghar Farhadi",
+        "id": 229931
+      }
+    ],
+    "actores": [
+      {
+        "name": "Isabelle Huppert",
+        "id": 17882,
+        "character": "Sylvie",
+        "profile_path": "/wGG9v1Uci3sfrbjt0bRXkLrTqjY.jpg"
+      },
+      {
+        "name": "Virginie Efira",
+        "id": 118178,
+        "character": "Anna / Nita",
+        "profile_path": "/sJFBDkZ2AMAkQBsSZricrUnZv50.jpg"
+      },
+      {
+        "name": "Vincent Cassel",
+        "id": 1925,
+        "character": "Pierre / Nicolas",
+        "profile_path": "/mItyAI8nARbG9THVV9vnQgiQfEe.jpg"
+      },
+      {
+        "name": "Pierre Niney",
+        "id": 145121,
+        "character": "Christophe / Théo",
+        "profile_path": "/z1GlY8YJcBbrnPKJyr7499qDqvQ.jpg"
+      },
+      {
+        "name": "Adam Bessa",
+        "id": 1886169,
+        "character": "Adam",
+        "profile_path": "/v8y5C5AA4G9Wr8ZbOZ0zbfNymIW.jpg"
+      }
+    ],
+    "géneros": [
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 53,
+        "name": "Suspense"
+      },
+      {
+        "id": 9648,
+        "name": "Misterio"
+      }
+    ],
+    "popularidad": 3.3154,
+    "puntuación": 5.819,
+    "votos": 83,
+    "adulto": false,
+    "video": false,
+    "año": "2026",
+    "imágenes": {
+      "backdrops": [
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
+          "vote_average": 3.334,
+          "vote_count": 1,
+          "width": 3840
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/7EcVzH7IJusrk0moIrjDoCzMF4c.jpg",
+          "vote_average": 2.278,
+          "vote_count": 3,
+          "width": 3840
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/3lKjspWl46OWPmn6jIp8Wo8UdP4.jpg",
+          "vote_average": 1.75,
+          "vote_count": 4,
+          "width": 3840
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/8mQayOm0n013Y36Rahd3O9OAuHT.jpg",
+          "vote_average": 1.75,
+          "vote_count": 4,
+          "width": 3840
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/iLGbLmi6aE97U7ma50CnH4aGWfj.jpg",
+          "vote_average": 1.75,
+          "vote_count": 4,
+          "width": 3840
+        }
+      ],
+      "posters": [
+        {
+          "aspect_ratio": 0.667,
+          "height": 3000,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/ryxifQm4mUtEcSPrmxGt7O8X2sI.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 2000
+        },
+        {
+          "aspect_ratio": 0.667,
+          "height": 1264,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/tVXj9lJxIH7YEs5lut9IzUeI52u.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 843
+        },
+        {
+          "aspect_ratio": 0.667,
+          "height": 1264,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/i74Hg6xct9SYTvDsjU25H8H5PQ2.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 843
+        }
+      ]
+    },
+    "última_actualización": "2026-12-18 10:11:32"
+  },
+  {
+    "id": 1301844,
+    "tmdb_id": 1301844,
+    "título": "Belén",
+    "título_original": "Belén",
+    "sinopsis": "En la provincia de Tucumán, Argentina, siguen Julieta, una joven acusada de infanticidio, y Soledad Deza, la audaz abogada que lo arriesga todo para asumir su caso altamente controvertido y que sienta precedentes. A medida que se desarrolla el juicio, la difícil situación de Julieta se convierte en un punto álgido en la batalla contra un sistema legal conservador, lo que provoca una oleada de indignación y una creciente ola de solidaridad que trasciende las fronteras.",
+    "poster_path": "/8VexwlZIucUDudwCc4OBHR6Ejxh.jpg",
+    "poster_local": "imagenes_estrenos/Bel_n_8VexwlZIucUDudwCc4OBHR6Ejxh.jpg",
+    "backdrop_path": "/rfARFd7JExZ348aP4DgrKyA2Nrp.jpg",
+    "backdrop_local": "imagenes_estrenos/Bel_n_backdrop_rfARFd7JExZ348aP4DgrKyA2Nrp.jpg",
+    "fecha_estreno": "2026-12-25T00:00:00.000Z",
+    "duración": "108 min",
+    "director": "Dolores Fonzi",
+    "directores": [
+      {
+        "name": "Dolores Fonzi",
+        "id": 74909
+      }
+    ],
+    "actores": [
+      {
+        "name": "Dolores Fonzi",
+        "id": 74909,
+        "character": "Soledad Deza",
+        "profile_path": "/4axi3Dz8zKK0b1kk54tPOeywb84.jpg"
+      },
+      {
+        "name": "Camila Plaate",
+        "id": 2286273,
+        "character": "Julieta / Belén",
+        "profile_path": "/qrtJYx5hKQ2p1oRMhkvdFLRVO7r.jpg"
+      },
+      {
+        "name": "Laura Paredes",
+        "id": 1107942,
+        "character": "Bárbara",
+        "profile_path": "/gWuxoUosFG72hpfFcV02kjevdOl.jpg"
+      },
+      {
+        "name": "Julieta Cardinali",
+        "id": 105736,
+        "character": "Beatriz Camaño",
+        "profile_path": "/l79R8XhjqEb3ekvm9NKzeUY7yIZ.jpg"
+      },
+      {
+        "name": "Luis Machín",
+        "id": 225408,
+        "character": "Juez Fariña",
+        "profile_path": "/bmYhohKi5WDgtSri6xnGCo8JRRi.jpg"
+      }
+    ],
+    "géneros": [
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ],
+    "popularidad": 1.7268,
+    "puntuación": 7.4,
+    "votos": 60,
+    "adulto": false,
+    "video": false,
+    "año": "2025",
+    "imágenes": {
+      "backdrops": [
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/rfARFd7JExZ348aP4DgrKyA2Nrp.jpg",
+          "vote_average": 3.334,
+          "vote_count": 1,
+          "width": 3840
+        },
+        {
+          "aspect_ratio": 1.777,
+          "height": 727,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/1scYAH5iRDq1bQulUq2fXy9Rcpr.jpg",
+          "vote_average": 3.334,
+          "vote_count": 0,
+          "width": 1292
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 900,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/ifgthzWorSjeb2fx6jl40zK1JEG.jpg",
+          "vote_average": 3.334,
+          "vote_count": 1,
+          "width": 1600
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/4rCaEPdW4TEZLfrhX2UvVqSqhHn.jpg",
+          "vote_average": 1.222,
+          "vote_count": 3,
+          "width": 3840
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/492MfuOjSOpbqugEWVFx1zpIaQB.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 3840
+        }
+      ],
+      "posters": [
+        {
+          "aspect_ratio": 0.708,
+          "height": 1200,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/8VexwlZIucUDudwCc4OBHR6Ejxh.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 850
+        },
+        {
+          "aspect_ratio": 0.667,
+          "height": 3000,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/hJr4tpSxEITIH2zi9UkuAq0lHPH.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 2000
+        }
+      ]
+    },
+    "última_actualización": "2026-12-18 10:11:33"
+  },
+  {
+    "id": 1300610,
+    "tmdb_id": 1300610,
+    "título": "Oca",
+    "título_original": "Oca",
+    "sinopsis": "",
+    "poster_path": "/aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
+    "poster_local": "imagenes_estrenos/Oca_aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
+    "backdrop_path": "/ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
+    "backdrop_local": "imagenes_estrenos/Oca_backdrop_ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
+    "fecha_estreno": "2026-12-25T00:00:00.000Z",
+    "duración": "109 min",
+    "director": "Karla Badillo",
+    "directores": [
+      {
+        "name": "Karla Badillo",
+        "id": 2539653
+      }
+    ],
+    "actores": [
+      {
+        "name": "Natalia Solián",
+        "id": 3514938,
+        "character": "Rafaela",
+        "profile_path": "/miG7BYdOLR8DvvqdfhGpukxGZLh.jpg"
+      },
+      {
+        "name": "Cecilia Suárez",
+        "id": 25911,
+        "character": "Palmira",
+        "profile_path": "/m2lUTpivduEiRwyPIrdg8hcI8zq.jpg"
+      },
+      {
+        "name": "Cristel Guadalupe",
+        "id": 5007880,
+        "character": "Rogelia",
+        "profile_path": null
+      },
+      {
+        "name": "Leonardo Ortizgris",
+        "id": 1050107,
+        "character": "Gabriel",
+        "profile_path": "/wHcbad4Jc6ZDh9IcqtV3OWasZG4.jpg"
+      },
+      {
+        "name": "Gerardo Trejoluna",
+        "id": 1301522,
+        "character": "Manuel",
+        "profile_path": "/fJzcjj3JrARh3iQEx5lMbCEfRKq.jpg"
+      }
+    ],
+    "géneros": [
+      {
+        "id": 35,
+        "name": "Comedia"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ],
+    "popularidad": 0.7035,
+    "puntuación": 0.0,
+    "votos": 0,
+    "adulto": false,
+    "video": false,
+    "año": "2026",
+    "imágenes": {
+      "backdrops": [
+        {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 1920
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 1080,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/qRacZRiOxAsMicGR9YTPoH0DyOt.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 1920
+        },
+        {
+          "aspect_ratio": 1.782,
+          "height": 864,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/k3qFPQbuGWWmukFOJcKOAbqlrOM.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 1540
+        }
+      ],
+      "posters": [
+        {
+          "aspect_ratio": 0.671,
+          "height": 750,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 503
         },
         {
           "aspect_ratio": 0.667,
           "height": 3000,
           "iso_3166_1": "ES",
           "iso_639_1": "es",
-          "file_path": "/r4C2q6ejnjGmi55WEZtHSFqwFE.jpg",
-          "vote_average": 0.166,
-          "vote_count": 1,
+          "file_path": "/5813i3latFR7BhQoCgaNEUEvcL3.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
           "width": 2000
+        },
+        {
+          "aspect_ratio": 0.699,
+          "height": 1544,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/2f6CL1AmcxT5JWNFHtip1fgItFv.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 1080
+        },
+        {
+          "aspect_ratio": 0.667,
+          "height": 1500,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/w1bNLg3AlftfsScisqZKMgs5mfe.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 1000
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:45"
+    "última_actualización": "2026-12-18 10:11:34"
   },
   {
     "id": 1777750,
@@ -1753,705 +2001,6 @@
     "última_actualización": "2026-12-17 22:08:46"
   },
   {
-    "id": 1499546,
-    "tmdb_id": 1499546,
-    "título": "Sucederá esta noche",
-    "título_original": "Succederà questa notte",
-    "sinopsis": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-    "poster_path": "/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
-    "poster_local": "imagenes_estrenos/Suceder__esta_noche_z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-    "backdrop_path": "/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-    "backdrop_local": "imagenes_estrenos/Suceder__esta_noche_backdrop_psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-    "fecha_estreno": "2026-12-25T00:00:00.000Z",
-    "duración": "103 min",
-    "director": "Nanni Moretti",
-    "directores": [
-      {
-        "name": "Nanni Moretti",
-        "id": 69488
-      }
-    ],
-    "actores": [
-      {
-        "name": "Louis Garrel",
-        "id": 16269,
-        "character": "Matteo",
-        "profile_path": "/iKJ1SL0im6tJVnE777HNLX2kUeG.jpg"
-      },
-      {
-        "name": "Jasmine Trinca",
-        "id": 69489,
-        "character": "Greta",
-        "profile_path": "/zpwHVGrExns5NA83m72lawDu3n4.jpg"
-      },
-      {
-        "name": "Angela Finocchiaro",
-        "id": 59640,
-        "character": "Agnese",
-        "profile_path": "/4ZgMeXRcZOBDwDLmucIB9gUkslP.jpg"
-      },
-      {
-        "name": "Elena Lietti",
-        "id": 1570257,
-        "character": "Cristina",
-        "profile_path": "/bkf83iCwg7YL3uMGbFRT4QHxYNq.jpg"
-      },
-      {
-        "name": "Antonio De Matteo",
-        "id": 1328364,
-        "character": "Federico",
-        "profile_path": "/eu2tqbYcnJBFj3G3TALetKns2f1.jpg"
-      }
-    ],
-    "géneros": [
-      {
-        "id": 18,
-        "name": "Drama"
-      },
-      {
-        "id": 10749,
-        "name": "Romance"
-      },
-      {
-        "id": 35,
-        "name": "Comedia"
-      }
-    ],
-    "popularidad": 3.6631,
-    "puntuación": 6.389,
-    "votos": 45,
-    "adulto": false,
-    "video": false,
-    "año": "2026",
-    "imágenes": {
-      "backdrops": [
-        {
-          "aspect_ratio": 1.778,
-          "height": 1800,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/psE6lXFajtD6btvuEdWYfAhDPP7.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 3200
-        },
-        {
-          "aspect_ratio": 1.777,
-          "height": 1688,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/tNDCZxSvfSlst71Gz03OxS3fCaW.jpg",
-          "vote_average": 1.75,
-          "vote_count": 2,
-          "width": 3000
-        }
-      ],
-      "posters": [
-        {
-          "aspect_ratio": 0.667,
-          "height": 3000,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/q8AORcggSGKfxFxpIUEwetikbpz.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 2000
-        }
-      ]
-    },
-    "última_actualización": "2026-12-17 22:08:46"
-  },
-  {
-    "id": 1157869,
-    "tmdb_id": 1157869,
-    "título": "Historias paralelas",
-    "título_original": "Histoires parallèles",
-    "sinopsis": "En busca de inspiración para su nueva novela, Sylvie espía a sus vecinos de enfrente. Cuando contrata al joven Adam para que la ayude con su rutina diaria, no imagina que él pondrá su vida y su obra patas arriba, hasta que la ficción que había imaginado supera la realidad de todos ellos.",
-    "poster_path": "/skVHP9WjL0N7urDMJGXev2RwoK8.jpg",
-    "poster_local": "imagenes_estrenos/Historias_paralelas_skVHP9WjL0N7urDMJGXev2RwoK8.jpg",
-    "backdrop_path": "/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
-    "backdrop_local": "imagenes_estrenos/Historias_paralelas_backdrop_mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
-    "fecha_estreno": "2026-12-25T00:00:00.000Z",
-    "duración": "139 min",
-    "director": "Asghar Farhadi",
-    "directores": [
-      {
-        "name": "Asghar Farhadi",
-        "id": 229931
-      }
-    ],
-    "actores": [
-      {
-        "name": "Isabelle Huppert",
-        "id": 17882,
-        "character": "Sylvie",
-        "profile_path": "/wGG9v1Uci3sfrbjt0bRXkLrTqjY.jpg"
-      },
-      {
-        "name": "Virginie Efira",
-        "id": 118178,
-        "character": "Anna / Nita",
-        "profile_path": "/sJFBDkZ2AMAkQBsSZricrUnZv50.jpg"
-      },
-      {
-        "name": "Vincent Cassel",
-        "id": 1925,
-        "character": "Pierre / Nicolas",
-        "profile_path": "/mItyAI8nARbG9THVV9vnQgiQfEe.jpg"
-      },
-      {
-        "name": "Pierre Niney",
-        "id": 145121,
-        "character": "Christophe / Théo",
-        "profile_path": "/z1GlY8YJcBbrnPKJyr7499qDqvQ.jpg"
-      },
-      {
-        "name": "Adam Bessa",
-        "id": 1886169,
-        "character": "Adam",
-        "profile_path": "/v8y5C5AA4G9Wr8ZbOZ0zbfNymIW.jpg"
-      }
-    ],
-    "géneros": [
-      {
-        "id": 18,
-        "name": "Drama"
-      },
-      {
-        "id": 53,
-        "name": "Suspense"
-      },
-      {
-        "id": 9648,
-        "name": "Misterio"
-      }
-    ],
-    "popularidad": 3.3884,
-    "puntuación": 5.819,
-    "votos": 83,
-    "adulto": false,
-    "video": false,
-    "año": "2026",
-    "imágenes": {
-      "backdrops": [
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/mJxnzi4GNQ5i9HGLcTwyrqCEKkl.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/7EcVzH7IJusrk0moIrjDoCzMF4c.jpg",
-          "vote_average": 2.278,
-          "vote_count": 3,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/3lKjspWl46OWPmn6jIp8Wo8UdP4.jpg",
-          "vote_average": 1.75,
-          "vote_count": 4,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/8mQayOm0n013Y36Rahd3O9OAuHT.jpg",
-          "vote_average": 1.75,
-          "vote_count": 4,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/iLGbLmi6aE97U7ma50CnH4aGWfj.jpg",
-          "vote_average": 1.75,
-          "vote_count": 4,
-          "width": 3840
-        }
-      ],
-      "posters": [
-        {
-          "aspect_ratio": 0.667,
-          "height": 3000,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/ryxifQm4mUtEcSPrmxGt7O8X2sI.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 2000
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 1264,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/tVXj9lJxIH7YEs5lut9IzUeI52u.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 843
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 1264,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/i74Hg6xct9SYTvDsjU25H8H5PQ2.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 843
-        }
-      ]
-    },
-    "última_actualización": "2026-12-17 22:08:46"
-  },
-  {
-    "id": 1301844,
-    "tmdb_id": 1301844,
-    "título": "Belén",
-    "título_original": "Belén",
-    "sinopsis": "En la provincia de Tucumán, Argentina, siguen Julieta, una joven acusada de infanticidio, y Soledad Deza, la audaz abogada que lo arriesga todo para asumir su caso altamente controvertido y que sienta precedentes. A medida que se desarrolla el juicio, la difícil situación de Julieta se convierte en un punto álgido en la batalla contra un sistema legal conservador, lo que provoca una oleada de indignación y una creciente ola de solidaridad que trasciende las fronteras.",
-    "poster_path": "/8VexwlZIucUDudwCc4OBHR6Ejxh.jpg",
-    "poster_local": "imagenes_estrenos/Bel_n_8VexwlZIucUDudwCc4OBHR6Ejxh.jpg",
-    "backdrop_path": "/rfARFd7JExZ348aP4DgrKyA2Nrp.jpg",
-    "backdrop_local": "imagenes_estrenos/Bel_n_backdrop_rfARFd7JExZ348aP4DgrKyA2Nrp.jpg",
-    "fecha_estreno": "2026-12-25T00:00:00.000Z",
-    "duración": "108 min",
-    "director": "Dolores Fonzi",
-    "directores": [
-      {
-        "name": "Dolores Fonzi",
-        "id": 74909
-      }
-    ],
-    "actores": [
-      {
-        "name": "Dolores Fonzi",
-        "id": 74909,
-        "character": "Soledad Deza",
-        "profile_path": "/4axi3Dz8zKK0b1kk54tPOeywb84.jpg"
-      },
-      {
-        "name": "Camila Plaate",
-        "id": 2286273,
-        "character": "Julieta / Belén",
-        "profile_path": "/qrtJYx5hKQ2p1oRMhkvdFLRVO7r.jpg"
-      },
-      {
-        "name": "Laura Paredes",
-        "id": 1107942,
-        "character": "Bárbara",
-        "profile_path": "/gWuxoUosFG72hpfFcV02kjevdOl.jpg"
-      },
-      {
-        "name": "Julieta Cardinali",
-        "id": 105736,
-        "character": "Beatriz Camaño",
-        "profile_path": "/l79R8XhjqEb3ekvm9NKzeUY7yIZ.jpg"
-      },
-      {
-        "name": "Luis Machín",
-        "id": 225408,
-        "character": "Juez Fariña",
-        "profile_path": "/bmYhohKi5WDgtSri6xnGCo8JRRi.jpg"
-      }
-    ],
-    "géneros": [
-      {
-        "id": 18,
-        "name": "Drama"
-      }
-    ],
-    "popularidad": 1.7122,
-    "puntuación": 7.4,
-    "votos": 60,
-    "adulto": false,
-    "video": false,
-    "año": "2025",
-    "imágenes": {
-      "backdrops": [
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/rfARFd7JExZ348aP4DgrKyA2Nrp.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.777,
-          "height": 727,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/1scYAH5iRDq1bQulUq2fXy9Rcpr.jpg",
-          "vote_average": 3.334,
-          "vote_count": 0,
-          "width": 1292
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 900,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/ifgthzWorSjeb2fx6jl40zK1JEG.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 1600
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/4rCaEPdW4TEZLfrhX2UvVqSqhHn.jpg",
-          "vote_average": 1.222,
-          "vote_count": 3,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/492MfuOjSOpbqugEWVFx1zpIaQB.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 3840
-        }
-      ],
-      "posters": [
-        {
-          "aspect_ratio": 0.708,
-          "height": 1200,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/8VexwlZIucUDudwCc4OBHR6Ejxh.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 850
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 3000,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/hJr4tpSxEITIH2zi9UkuAq0lHPH.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 2000
-        }
-      ]
-    },
-    "última_actualización": "2026-12-17 22:08:47"
-  },
-  {
-    "id": 1300610,
-    "tmdb_id": 1300610,
-    "título": "Oca",
-    "título_original": "Oca",
-    "sinopsis": "",
-    "poster_path": "/aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
-    "poster_local": "imagenes_estrenos/Oca_aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
-    "backdrop_path": "/ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
-    "backdrop_local": "imagenes_estrenos/Oca_backdrop_ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
-    "fecha_estreno": "2026-12-25T00:00:00.000Z",
-    "duración": "109 min",
-    "director": "Karla Badillo",
-    "directores": [
-      {
-        "name": "Karla Badillo",
-        "id": 2539653
-      }
-    ],
-    "actores": [
-      {
-        "name": "Natalia Solián",
-        "id": 3514938,
-        "character": "Rafaela",
-        "profile_path": "/miG7BYdOLR8DvvqdfhGpukxGZLh.jpg"
-      },
-      {
-        "name": "Cecilia Suárez",
-        "id": 25911,
-        "character": "Palmira",
-        "profile_path": "/m2lUTpivduEiRwyPIrdg8hcI8zq.jpg"
-      },
-      {
-        "name": "Cristel Guadalupe",
-        "id": 5007880,
-        "character": "Rogelia",
-        "profile_path": null
-      },
-      {
-        "name": "Leonardo Ortizgris",
-        "id": 1050107,
-        "character": "Gabriel",
-        "profile_path": "/wHcbad4Jc6ZDh9IcqtV3OWasZG4.jpg"
-      },
-      {
-        "name": "Gerardo Trejoluna",
-        "id": 1301522,
-        "character": "Manuel",
-        "profile_path": "/fJzcjj3JrARh3iQEx5lMbCEfRKq.jpg"
-      }
-    ],
-    "géneros": [
-      {
-        "id": 35,
-        "name": "Comedia"
-      },
-      {
-        "id": 18,
-        "name": "Drama"
-      }
-    ],
-    "popularidad": 0.6971,
-    "puntuación": 0.0,
-    "votos": 0,
-    "adulto": false,
-    "video": false,
-    "año": "2026",
-    "imágenes": {
-      "backdrops": [
-        {
-          "aspect_ratio": 1.778,
-          "height": 1080,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1920
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 1080,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/qRacZRiOxAsMicGR9YTPoH0DyOt.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1920
-        },
-        {
-          "aspect_ratio": 1.782,
-          "height": 864,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/k3qFPQbuGWWmukFOJcKOAbqlrOM.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1540
-        }
-      ],
-      "posters": [
-        {
-          "aspect_ratio": 0.671,
-          "height": 750,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 503
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 3000,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/5813i3latFR7BhQoCgaNEUEvcL3.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 2000
-        },
-        {
-          "aspect_ratio": 0.699,
-          "height": 1544,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/2f6CL1AmcxT5JWNFHtip1fgItFv.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1080
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 1500,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/w1bNLg3AlftfsScisqZKMgs5mfe.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1000
-        }
-      ]
-    },
-    "última_actualización": "2026-12-17 22:08:47"
-  },
-  {
-    "id": 1300610,
-    "tmdb_id": 1300610,
-    "título": "Oca",
-    "título_original": "Oca",
-    "sinopsis": "",
-    "poster_path": "/aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
-    "poster_local": "imagenes_estrenos/Oca_aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
-    "backdrop_path": "/ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
-    "backdrop_local": "imagenes_estrenos/Oca_backdrop_ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
-    "fecha_estreno": "2026-12-25T00:00:00.000Z",
-    "duración": "109 min",
-    "director": "Karla Badillo",
-    "directores": [
-      {
-        "name": "Karla Badillo",
-        "id": 2539653
-      }
-    ],
-    "actores": [
-      {
-        "name": "Natalia Solián",
-        "id": 3514938,
-        "character": "Rafaela",
-        "profile_path": "/miG7BYdOLR8DvvqdfhGpukxGZLh.jpg"
-      },
-      {
-        "name": "Cecilia Suárez",
-        "id": 25911,
-        "character": "Palmira",
-        "profile_path": "/m2lUTpivduEiRwyPIrdg8hcI8zq.jpg"
-      },
-      {
-        "name": "Cristel Guadalupe",
-        "id": 5007880,
-        "character": "Rogelia",
-        "profile_path": null
-      },
-      {
-        "name": "Leonardo Ortizgris",
-        "id": 1050107,
-        "character": "Gabriel",
-        "profile_path": "/wHcbad4Jc6ZDh9IcqtV3OWasZG4.jpg"
-      },
-      {
-        "name": "Gerardo Trejoluna",
-        "id": 1301522,
-        "character": "Manuel",
-        "profile_path": "/fJzcjj3JrARh3iQEx5lMbCEfRKq.jpg"
-      }
-    ],
-    "géneros": [
-      {
-        "id": 35,
-        "name": "Comedia"
-      },
-      {
-        "id": 18,
-        "name": "Drama"
-      }
-    ],
-    "popularidad": 0.6971,
-    "puntuación": 0.0,
-    "votos": 0,
-    "adulto": false,
-    "video": false,
-    "año": "2026",
-    "imágenes": {
-      "backdrops": [
-        {
-          "aspect_ratio": 1.778,
-          "height": 1080,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/ualI43I6fttjofqJcw4Ihj9gD0K.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1920
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 1080,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/qRacZRiOxAsMicGR9YTPoH0DyOt.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1920
-        },
-        {
-          "aspect_ratio": 1.782,
-          "height": 864,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/k3qFPQbuGWWmukFOJcKOAbqlrOM.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1540
-        }
-      ],
-      "posters": [
-        {
-          "aspect_ratio": 0.671,
-          "height": 750,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/aJvxTjLGJXfs9Kv0Nfa5AdOlLUS.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 503
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 3000,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/5813i3latFR7BhQoCgaNEUEvcL3.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 2000
-        },
-        {
-          "aspect_ratio": 0.699,
-          "height": 1544,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/2f6CL1AmcxT5JWNFHtip1fgItFv.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1080
-        },
-        {
-          "aspect_ratio": 0.667,
-          "height": 1500,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/w1bNLg3AlftfsScisqZKMgs5mfe.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1000
-        }
-      ]
-    },
-    "última_actualización": "2026-12-17 22:08:48"
-  },
-  {
     "id": 1591675,
     "tmdb_id": 1591675,
     "título": "Look Back",
@@ -2508,7 +2057,7 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 5.728,
+    "popularidad": 5.5993,
     "puntuación": 8.4,
     "votos": 88,
     "adulto": false,
@@ -2620,7 +2169,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:46"
+    "última_actualización": "2026-12-18 10:11:31"
   },
   {
     "id": 1300926,
@@ -2695,7 +2244,7 @@
         "name": "Ciencia ficción"
       }
     ],
-    "popularidad": 23.3359,
+    "popularidad": 25.7452,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -2777,7 +2326,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:45"
+    "última_actualización": "2026-12-18 10:11:30"
   },
   {
     "id": 1532610,
@@ -2840,7 +2389,7 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 20.5496,
+    "popularidad": 18.9177,
     "puntuación": 6.1,
     "votos": 12,
     "adulto": false,
@@ -2912,7 +2461,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:45"
+    "última_actualización": "2026-12-18 10:11:31"
   },
   {
     "id": 1437981,
@@ -2979,7 +2528,7 @@
         "name": "Bélica"
       }
     ],
-    "popularidad": 12.2227,
+    "popularidad": 11.9601,
     "puntuación": 7.5,
     "votos": 40,
     "adulto": false,
@@ -3091,7 +2640,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:45"
+    "última_actualización": "2026-12-18 10:11:31"
   },
   {
     "id": 1783068,
@@ -3150,7 +2699,7 @@
         "name": "Comedia"
       }
     ],
-    "popularidad": 1.2801,
+    "popularidad": 1.0717,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -3181,7 +2730,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:47"
+    "última_actualización": "2026-12-18 10:11:33"
   },
   {
     "id": 1509676,
@@ -3240,7 +2789,7 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 0.6984,
+    "popularidad": 0.5734,
     "puntuación": 8.2,
     "votos": 6,
     "adulto": false,
@@ -3292,7 +2841,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:48"
+    "última_actualización": "2026-12-18 10:11:34"
   },
   {
     "id": 1548560,
@@ -3351,7 +2900,7 @@
         "name": "Comedia"
       }
     ],
-    "popularidad": 0.5525,
+    "popularidad": 0.4608,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -3383,7 +2932,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:48"
+    "última_actualización": "2026-12-18 10:11:34"
   },
   {
     "id": 1377237,
@@ -3450,9 +2999,9 @@
         "name": "Suspense"
       }
     ],
-    "popularidad": 22.763,
-    "puntuación": 8.1,
-    "votos": 957,
+    "popularidad": 27.5529,
+    "puntuación": 8.078,
+    "votos": 961,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -3562,7 +3111,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:45"
+    "última_actualización": "2026-12-18 10:11:30"
   },
   {
     "id": 1318864,
@@ -3625,7 +3174,7 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 1.9952,
+    "popularidad": 2.0309,
     "puntuación": 6.6,
     "votos": 85,
     "adulto": false,
@@ -3717,7 +3266,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:47"
+    "última_actualización": "2026-12-18 10:11:33"
   },
   {
     "id": 1356484,
@@ -3780,7 +3329,7 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 1.7459,
+    "popularidad": 1.6975,
     "puntuación": 7.7,
     "votos": 39,
     "adulto": false,
@@ -3852,7 +3401,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:47"
+    "última_actualización": "2026-12-18 10:11:33"
   },
   {
     "id": 1704914,
@@ -3915,7 +3464,7 @@
         "name": "Suspense"
       }
     ],
-    "popularidad": 0.7784,
+    "popularidad": 0.6344,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -3936,7 +3485,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 10:13:09"
+    "última_actualización": "2026-12-18 10:11:34"
   },
   {
     "id": 1421903,
@@ -3995,7 +3544,7 @@
         "name": "Terror"
       }
     ],
-    "popularidad": 22.3152,
+    "popularidad": 22.9242,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -4009,8 +3558,8 @@
           "iso_3166_1": null,
           "iso_639_1": null,
           "file_path": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-          "vote_average": 5.778,
-          "vote_count": 9,
+          "vote_average": 5.25,
+          "vote_count": 10,
           "width": 2555
         },
         {
@@ -4018,9 +3567,19 @@
           "height": 2160,
           "iso_3166_1": null,
           "iso_639_1": null,
-          "file_path": "/76XsCUNn7ZeHW0fOqSMkcG3Dgc9.jpg",
+          "file_path": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
           "vote_average": 3.334,
           "vote_count": 1,
+          "width": 3840
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/2uamdVhsENXwwDHlmxDojIuwSbA.jpg",
+          "vote_average": 3.034,
+          "vote_count": 15,
           "width": 3840
         },
         {
@@ -4029,8 +3588,8 @@
           "iso_3166_1": null,
           "iso_639_1": null,
           "file_path": "/uE8hkVemHF0pd8D0bKRPQ5xg7AC.jpg",
-          "vote_average": 3.334,
-          "vote_count": 2,
+          "vote_average": 2.278,
+          "vote_count": 3,
           "width": 3840
         },
         {
@@ -4038,19 +3597,9 @@
           "height": 2160,
           "iso_3166_1": null,
           "iso_639_1": null,
-          "file_path": "/sasrHm7U7z037RygKADnzRozbEa.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/f7NddkD3s2HpCs7qSYIQj5Rz3pM.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
+          "file_path": "/rLoTnEUmQOuT4Kt7BiqQfhjsMUd.jpg",
+          "vote_average": 2.278,
+          "vote_count": 3,
           "width": 3840
         }
       ],
@@ -4107,7 +3656,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:45"
+    "última_actualización": "2026-12-18 10:11:31"
   },
   {
     "id": 848700,
@@ -4174,7 +3723,7 @@
         "name": "Suspense"
       }
     ],
-    "popularidad": 8.8422,
+    "popularidad": 8.247,
     "puntuación": 7.335,
     "votos": 79,
     "adulto": false,
@@ -4276,7 +3825,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:46"
+    "última_actualización": "2026-12-18 10:11:31"
   },
   {
     "id": 1341138,
@@ -4290,15 +3839,15 @@
     "backdrop_local": "imagenes_estrenos/Relajadas_y_muy_peligrosas_backdrop_ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg",
     "fecha_estreno": "2027-01-08T00:00:00.000Z",
     "duración": "97 min",
-    "director": "Jon Lucas, Scott Moore",
+    "director": "Scott Moore, Jon Lucas",
     "directores": [
-      {
-        "name": "Jon Lucas",
-        "id": 52114
-      },
       {
         "name": "Scott Moore",
         "id": 52115
+      },
+      {
+        "name": "Jon Lucas",
+        "id": 52114
       }
     ],
     "actores": [
@@ -4339,7 +3888,7 @@
         "name": "Comedia"
       }
     ],
-    "popularidad": 5.6395,
+    "popularidad": 6.6467,
     "puntuación": 6.4,
     "votos": 77,
     "adulto": false,
@@ -4451,7 +4000,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-17 22:08:46"
+    "última_actualización": "2026-12-18 10:11:32"
   },
   {
     "id": 1455247,
@@ -4510,9 +4059,9 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 2.819,
-    "puntuación": 4.5,
-    "votos": 2,
+    "popularidad": 2.9684,
+    "puntuación": 5.167,
+    "votos": 3,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -4571,7 +4120,7 @@
       ],
       "posters": []
     },
-    "última_actualización": "2026-12-17 22:08:46"
+    "última_actualización": "2026-12-18 10:11:32"
   },
   {
     "id": 587357,
@@ -4646,7 +4195,7 @@
         "name": "Familia"
       }
     ],
-    "popularidad": 2.0731,
+    "popularidad": 2.0655,
     "puntuación": 7.8,
     "votos": 11,
     "adulto": false,
@@ -4707,6 +4256,6 @@
       ],
       "posters": []
     },
-    "última_actualización": "2026-12-17 22:08:47"
+    "última_actualización": "2026-12-18 10:11:33"
   }
 ]
