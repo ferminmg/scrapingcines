@@ -1,7 +1,0 @@
-2026-12-20 20:03:45,466 - INFO - Iniciando proceso de scraping
-2026-12-20 20:04:06,050 - ERROR - No se pudo recuperar la crítica de DIOS MÍO, PERO ¿QUÉ NOS HAS HECHO?  de Philippe de Chauveron: HTTPSConnectionPool(host='ghostintheblog.com', port=443): Read timed out. (read timeout=20)
-2026-12-20 20:04:06,059 - INFO - Críticas reparadas: 0, sin poder reparar: 1
-2026-12-20 20:04:06,061 - INFO - Posts existentes encontrados: 2822
-2026-12-20 20:04:06,061 - INFO - Intentando obtener posts desde: https://ghostintheblog.com/
-2026-12-20 20:04:11,488 - ERROR - Error al obtener posts: 503 Server Error: Service Unavailable for url: https://ghostintheblog.com/
-2026-12-20 20:04:11,488 - INFO - Proceso completado. Posts nuevos guardados: 0
