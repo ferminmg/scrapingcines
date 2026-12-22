@@ -27,6 +27,36 @@
                 "fecha": "2026-12-24",
                 "hora": "16:05",
                 "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=35860"
+            },
+            {
+                "fecha": "2026-12-25",
+                "hora": "21:00",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=36040"
+            },
+            {
+                "fecha": "2026-12-26",
+                "hora": "20:55",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=36010"
+            },
+            {
+                "fecha": "2026-12-27",
+                "hora": "20:55",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=36024"
+            },
+            {
+                "fecha": "2026-12-28",
+                "hora": "20:55",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=36050"
+            },
+            {
+                "fecha": "2026-12-29",
+                "hora": "20:50",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=36075"
+            },
+            {
+                "fecha": "2026-12-30",
+                "hora": "20:55",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=36087"
             }
         ],
         "cine": "Yelmo Itaroa",
@@ -36,6 +66,24 @@
         "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
         "año": "2026",
         "tmdb_id": 1003596
+    },
+    {
+        "título": "Jumanji: Mundo abierto",
+        "cartel": "imagenes_filmaffinity/tmdb_bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-29",
+                "hora": "19:40",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=jumanji-mundo-abierto&session=35923"
+            }
+        ],
+        "cine": "Yelmo Itaroa",
+        "director": "Jake Kasdan",
+        "duración": "121 min",
+        "actores": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Alex Wolff",
+        "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+        "año": "2026",
+        "tmdb_id": 1260649
     },
     {
         "título": "Dune Parte Tres",
