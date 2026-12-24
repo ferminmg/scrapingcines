@@ -4,11 +4,6 @@
         "cartel": "imagenes_peliculas/tmdb_uj4eugmfnac4chbvetrz04mxzka.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-23",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-25",
                 "hora": "20:30",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104075&eventCode=105167"
@@ -53,11 +48,6 @@
         "cartel": "imagenes_peliculas/tmdb_bxtnydklytjsqrbyqdprkovloun.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-23",
-                "hora": "21:40",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2026-12-25",
                 "hora": "21:40",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104071&eventCode=105135"
@@ -95,93 +85,6 @@
         "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
         "año": "2026",
         "tmdb_id": 1003596,
-        "nota": null
-    },
-    {
-        "título": "Wild Horse Nine",
-        "cartel": "imagenes_peliculas/tmdb_bldrhn76oinyielv1qw3tfdkqc8.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-23",
-                "hora": "22:15",
-                "enlace_entradas": ""
-            }
-        ],
-        "cine": "Golem Baiona",
-        "director": "Martin McDonagh",
-        "duración": "117 min",
-        "actores": "Sam Rockwell, John Malkovich, Steve Buscemi, Mariana di Girolamo, Ailín Salas",
-        "sinopsis": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
-        "año": "2026",
-        "tmdb_id": 891621,
-        "nota": null
-    },
-    {
-        "título": "Club Kid",
-        "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-23",
-                "hora": "19:15",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2026-12-25",
-                "hora": "21:40",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94082&eventCode=117039"
-            },
-            {
-                "fecha": "2026-12-26",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94098&eventCode=117039"
-            },
-            {
-                "fecha": "2026-12-27",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94113&eventCode=117039"
-            },
-            {
-                "fecha": "2026-12-28",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94127&eventCode=117039"
-            },
-            {
-                "fecha": "2026-12-29",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94141&eventCode=117039"
-            },
-            {
-                "fecha": "2026-12-30",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94155&eventCode=117039"
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "Jordan Firstman",
-        "duración": "122 min",
-        "actores": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell-Baptiste",
-        "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-        "año": "2026",
-        "tmdb_id": 1585239,
-        "nota": null
-    },
-    {
-        "título": "Fatherland",
-        "cartel": "imagenes_peliculas/tmdb_mb1lrvrscumvg9mapktjlu58czc.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-23",
-                "hora": "19:30",
-                "enlace_entradas": ""
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "Paweł Pawlikowski",
-        "duración": "82 min",
-        "actores": "Sandra Hüller, Hanns Zischler, August Diehl, Anna Madeley, Devid Striesow",
-        "sinopsis": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
-        "año": "2026",
-        "tmdb_id": 1437696,
         "nota": null
     },
     {
@@ -273,6 +176,50 @@
         "nota": null
     },
     {
+        "título": "Club Kid",
+        "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
+        "horarios": [
+            {
+                "fecha": "2026-12-25",
+                "hora": "21:40",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94082&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-26",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94098&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-27",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94113&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-28",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94127&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-29",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94141&eventCode=117039"
+            },
+            {
+                "fecha": "2026-12-30",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94155&eventCode=117039"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Jordan Firstman",
+        "duración": "122 min",
+        "actores": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell-Baptiste",
+        "sinopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
+        "año": "2026",
+        "tmdb_id": 1585239,
+        "nota": null
+    },
+    {
         "título": "Wild Horse Nine",
         "cartel": "imagenes_peliculas/tmdb_bldrhn76oinyielv1qw3tfdkqc8.jpg",
         "horarios": [
@@ -317,19 +264,28 @@
         "nota": null
     },
     {
+        "título": "A Fox Under a Pink Moon",
+        "cartel": "imagenes_peliculas/1787132726.jpg",
+        "horarios": [
+            {
+                "fecha": "2027-01-13",
+                "hora": "19:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=92314&eventCode=113911"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Mehrdad Oskouei, Soraya Akhlaghi",
+        "duración": "77 min",
+        "actores": null,
+        "sinopsis": "Soraya, una artista afgana de dieciséis años, documenta utilizando únicamente su teléfono móvil, sus intentos de escapar de Irán durante un período de cinco años, con la esperanza de reunirse con su madre en Austria. Combinando imágenes personales, animación y escultura, la película deja al descubierto la determinación de Soraya de abrirse su propio camino. La historia Con solo 16 años, la Soraya ya crea dibujos y esculturas tan bellos como inquietantes. Esta escultora e ilustradora afgana, de carácter firme, hace cinco años que intenta escapar de Irán para reunirse con su madre en Austria. Este autorretrato, pleno de matices, entrelaza escenas estremecedoras de sus intentos de fuga con noticias políticas sobre Afganistán y videos donde canta y baila —o muestra los moratones que le ha dejado la violencia. La Soraya está casada con un hombre violento y está decidida a construir su propio futuro. Mehrdad Oskouei dirigió íntegramente la película a distancia, mientras la misma Soraya grabó todo el material a lo largo de cinco años con su teléfono móvil. Estas imágenes se alternan con planes de sus dibujos y de animaciones surrealistas. Para la Soraya, crear arte no es un simple pasatiempo: a sus dibujos y a las esculturas que modela con cartones de huevos remojados o con arcilla que recoge durante sus rutas de fuga aboca todas sus inquietudes, alegrías y miedos. En muchas de sus obras aparecen figuras recurrentes: un zorro fiel que lo acompaña en el viaje, una luna rosa que velatorio siempre por ella y un payaso que nunca ríe, un personaje con quien la Soraya se identifica. La dirección Mehrdad Oskouei (1969, Teherán) es un cineasta, productor y fotógrafo iraní conocido por su trabajo profundamente humanista y aclamado por la crítica. Ha dirigido, producido y escrito más de 25 documentales y cortometrajes, muchos de los cuales han sido proyectados en prestigiosos festivales internacionales, donde han obtenido más de 180 premios. La codirectora Soraya Akhlaghi es una artista multidisciplinar que trabaja en los campos de la escultura, la pintura y el cine. Entre 2018 y 2025 trabajó como directora de fotografía, ingeniera de sonido y codirectora de la película A Fox Under a Pink Moon, dirigida y producida por Mehrdad Oskouei, de la que es también el personaje principal. Premios y festivales Premio del Jurado Joven – Reteena – Sección Oficial Visions, DocsBarcelona, 2026 Premio a la Mejor Película de la Competición Internacional, IDFA 2025",
+        "año": null,
+        "tmdb_id": null,
+        "nota": "Doc del mes"
+    },
+    {
         "título": "Dune: Parte Tres",
         "cartel": "imagenes_peliculas/tmdb_uj4eugmfnac4chbvetrz04mxzka.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-23",
-                "hora": "18:30",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2026-12-23",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-24",
                 "hora": "17:00",
@@ -349,16 +305,6 @@
         "título": "Vengadores: Doomsday",
         "cartel": "imagenes_peliculas/tmdb_bxtnydklytjsqrbyqdprkovloun.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-23",
-                "hora": "17:30",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2026-12-23",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2026-12-24",
                 "hora": "17:00",
