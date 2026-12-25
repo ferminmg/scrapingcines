@@ -88,6 +88,25 @@
         "nota": null
     },
     {
+        "título": "Zinema eta Zientzia: Interstellar",
+        "cartel": "imagenes_peliculas/tmdb_d1qkiytcef3gdtxvtfxfaqwwah9.jpg",
+        "horarios": [
+            {
+                "fecha": "2027-01-14",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104042&eventCode=129943"
+            }
+        ],
+        "cine": "Golem Baiona",
+        "director": "Christopher Nolan",
+        "duración": "169 min",
+        "actores": "Matthew McConaughey, Anne Hathaway, Michael Caine, Jessica Chastain, Casey Affleck",
+        "sinopsis": "Un grupo de exploradores hacen uso de un agujero de gusano recientemente descubierto para superar las limitaciones de los viajes espaciales tripulados y vencer las inmensas distancias que tiene un viaje interestelar.",
+        "año": "2014",
+        "tmdb_id": 157336,
+        "nota": null
+    },
+    {
         "título": "Puedes verlo todo",
         "cartel": "imagenes_peliculas/tmdb_hcufualgeqy1ykhd3i0hz5sgczl.jpg",
         "horarios": [
@@ -281,44 +300,6 @@
         "año": null,
         "tmdb_id": null,
         "nota": "Doc del mes"
-    },
-    {
-        "título": "Dune: Parte Tres",
-        "cartel": "imagenes_peliculas/tmdb_uj4eugmfnac4chbvetrz04mxzka.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-24",
-                "hora": "17:00",
-                "enlace_entradas": ""
-            }
-        ],
-        "cine": "Golem La Morea",
-        "director": "Denis Villeneuve",
-        "duración": "150 min",
-        "actores": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Anya Taylor-Joy",
-        "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-        "año": "2026",
-        "tmdb_id": 1170608,
-        "nota": null
-    },
-    {
-        "título": "Vengadores: Doomsday",
-        "cartel": "imagenes_peliculas/tmdb_bxtnydklytjsqrbyqdprkovloun.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-24",
-                "hora": "17:00",
-                "enlace_entradas": ""
-            }
-        ],
-        "cine": "Golem La Morea",
-        "director": "Joe Russo, Anthony Russo",
-        "duración": "165 min",
-        "actores": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
-        "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-        "año": "2026",
-        "tmdb_id": 1003596,
-        "nota": null
     },
     {
         "título": "Interstellar",
