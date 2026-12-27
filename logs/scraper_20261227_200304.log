@@ -1,0 +1,57 @@
+2026-12-27 20:03:04,899 - INFO - Iniciando proceso de scraping
+2026-12-27 20:03:06,561 - WARNING - Crítica rota sin post en el blog: DIOS MÍO, PERO ¿QUÉ NOS HAS HECHO?  de Philippe de Chauveron (2022-08-26)
+2026-12-27 20:03:06,573 - INFO - Críticas reparadas: 0, sin poder reparar: 1
+2026-12-27 20:03:06,575 - INFO - Posts existentes encontrados: 2822
+2026-12-27 20:03:06,575 - INFO - Intentando obtener posts desde: https://ghostintheblog.com/
+2026-12-27 20:03:08,341 - INFO - Se encontraron 10 posts
+2026-12-27 20:03:08,341 - INFO - Comenzando extracción de información del post
+2026-12-27 20:03:08,342 - INFO - Título del post: PUEDES VERLO TODO de Nathan Fielder y Lance Oppenheim
+2026-12-27 20:03:08,342 - INFO - Fecha del post: 2026-12-27T18:38:13+01:00
+2026-12-27 20:03:08,342 - INFO - Obteniendo contenido completo de: https://ghostintheblog.com/puedes-verlo-todo-documental-elizabeth-holmes/
+2026-12-27 20:03:10,960 - INFO - Contenido extraído y estructurado (4611 caracteres)
+2026-12-27 20:03:10,961 - INFO - Guardando post en: posts/PUEDES_VERLO_TODO_2026-12-27.json
+2026-12-27 20:03:10,961 - INFO - Post guardado exitosamente
+2026-12-27 20:03:10,961 - INFO - Actualizando índice de películas
+2026-12-27 20:03:10,961 - INFO - Archivo de índice: /home/runner/work/scrapingcines/scrapingcines/index.json
+2026-12-27 20:03:10,965 - INFO - Índice existente cargado con 2731 películas
+2026-12-27 20:03:10,977 - INFO - Película agregada al índice: PUEDES VERLO TODO
+2026-12-27 20:03:10,977 - INFO - Nuevo post guardado: PUEDES VERLO TODO de Nathan Fielder y Lance Oppenheim
+2026-12-27 20:03:10,977 - INFO - Comenzando extracción de información del post
+2026-12-27 20:03:10,978 - INFO - Título del post: VENGADORES: DOOMSDAY de Anthony Russo y Joe Russo
+2026-12-27 20:03:10,978 - INFO - Fecha del post: 2026-12-27T18:32:01+01:00
+2026-12-27 20:03:10,978 - INFO - Obteniendo contenido completo de: https://ghostintheblog.com/vengadores-doomsday-critica-hermanos-russo/
+2026-12-27 20:03:13,264 - INFO - Contenido extraído y estructurado (2652 caracteres)
+2026-12-27 20:03:13,265 - INFO - Guardando post en: posts/VENGADORES_DOOMSDAY_2026-12-27.json
+2026-12-27 20:03:13,265 - INFO - Post guardado exitosamente
+2026-12-27 20:03:13,265 - INFO - Actualizando índice de películas
+2026-12-27 20:03:13,265 - INFO - Archivo de índice: /home/runner/work/scrapingcines/scrapingcines/index.json
+2026-12-27 20:03:13,269 - INFO - Índice existente cargado con 2732 películas
+2026-12-27 20:03:13,281 - INFO - Película agregada al índice: VENGADORES: DOOMSDAY
+2026-12-27 20:03:13,282 - INFO - Nuevo post guardado: VENGADORES: DOOMSDAY de Anthony Russo y Joe Russo
+2026-12-27 20:03:13,282 - INFO - Comenzando extracción de información del post
+2026-12-27 20:03:13,282 - INFO - Título del post: TALENTO PARA MATAR de Anton Corbijn
+2026-12-27 20:03:13,282 - INFO - Fecha del post: 2026-12-27T18:19:38+01:00
+2026-12-27 20:03:13,282 - INFO - Obteniendo contenido completo de: https://ghostintheblog.com/ttalento-para-matar-helen-mirren-patricia-highsmith/
+2026-12-27 20:03:15,525 - INFO - Contenido extraído y estructurado (2747 caracteres)
+2026-12-27 20:03:15,526 - INFO - Guardando post en: posts/TALENTO_PARA_MATAR_2026-12-27.json
+2026-12-27 20:03:15,527 - INFO - Post guardado exitosamente
+2026-12-27 20:03:15,527 - INFO - Actualizando índice de películas
+2026-12-27 20:03:15,527 - INFO - Archivo de índice: /home/runner/work/scrapingcines/scrapingcines/index.json
+2026-12-27 20:03:15,530 - INFO - Índice existente cargado con 2733 películas
+2026-12-27 20:03:15,542 - INFO - Película agregada al índice: TALENTO PARA MATAR
+2026-12-27 20:03:15,542 - INFO - Nuevo post guardado: TALENTO PARA MATAR de Anton Corbijn
+2026-12-27 20:03:15,543 - INFO - Comenzando extracción de información del post
+2026-12-27 20:03:15,543 - INFO - Post ya existente, saltando: FATHERLAND de Pawel Pawlikowski
+2026-12-27 20:03:15,543 - INFO - Comenzando extracción de información del post
+2026-12-27 20:03:15,543 - INFO - Post ya existente, saltando: AHORA LOS SUEGROS SON ELLOS de John Hamburg
+2026-12-27 20:03:15,543 - INFO - Comenzando extracción de información del post
+2026-12-27 20:03:15,543 - INFO - Post ya existente, saltando: HERMANAS de Ione Hernández Sáenz
+2026-12-27 20:03:15,543 - INFO - Comenzando extracción de información del post
+2026-12-27 20:03:15,543 - INFO - Post ya existente, saltando: EL DIRECTOR de Dani de la Orden
+2026-12-27 20:03:15,543 - INFO - Comenzando extracción de información del post
+2026-12-27 20:03:15,544 - INFO - Post ya existente, saltando: ADOLESCENCIA, SEXO Y MUERTE EN CAMPAMENTO MIASMA de Jane Schoenbrun
+2026-12-27 20:03:15,544 - INFO - Comenzando extracción de información del post
+2026-12-27 20:03:15,544 - INFO - Post ya existente, saltando: IRON BOY de Louis Clichy
+2026-12-27 20:03:15,544 - INFO - Comenzando extracción de información del post
+2026-12-27 20:03:15,544 - INFO - Post ya existente, saltando: WILD HORSE NINE de Martin McDonagh
+2026-12-27 20:03:15,544 - INFO - Proceso completado. Posts nuevos guardados: 3
