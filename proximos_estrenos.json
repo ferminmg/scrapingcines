@@ -176,7 +176,7 @@
     "título": "Angry Birds 3: La Pelicula",
     "título_original": "The Angry Birds Movie 3",
     "sinopsis": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-    "poster_path": "/Ac6pEfyqB2Aqvw5VQ2gYwESWHNz.jpg",
+    "poster_path": "/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
     "poster_local": "imagenes_estrenos/Angry_Birds_3__La_Pelicula_Ac6pEfyqB2Aqvw5VQ2gYwESWHNz.jpg",
     "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
     "backdrop_local": "imagenes_estrenos/Angry_Birds_3__La_Pelicula_backdrop_ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
@@ -314,6 +314,16 @@
           "width": 2000
         },
         {
+          "aspect_ratio": 0.677,
+          "height": 1551,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+          "vote_average": 3.334,
+          "vote_count": 1,
+          "width": 1050
+        },
+        {
           "aspect_ratio": 0.667,
           "height": 3000,
           "iso_3166_1": null,
@@ -345,7 +355,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:46"
+    "última_actualización": "2026-12-28 22:10:52"
   },
   {
     "id": 1437981,
@@ -413,8 +423,8 @@
       }
     ],
     "popularidad": 15.2807,
-    "puntuación": 7.447,
-    "votos": 47,
+    "puntuación": 7.458,
+    "votos": 48,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -524,7 +534,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:47"
+    "última_actualización": "2026-12-28 22:10:53"
   },
   {
     "id": 1532610,
@@ -659,7 +669,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:47"
+    "última_actualización": "2026-12-28 22:10:53"
   },
   {
     "id": 1509676,
@@ -719,8 +729,8 @@
       }
     ],
     "popularidad": 1.0716,
-    "puntuación": 8.2,
-    "votos": 6,
+    "puntuación": 8.214,
+    "votos": 7,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -770,7 +780,97 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:49"
+    "última_actualización": "2026-12-28 22:10:54"
+  },
+  {
+    "id": 1783068,
+    "tmdb_id": 1783068,
+    "título": "Vaya tropa",
+    "título_original": "Vaya tropa",
+    "sinopsis": "Montse y Berto, unos padres desesperados que han probado todos los métodos educativos a su alcance con sus cuatro hijos malcriados, deciden contratar los servicios de la temible y misteriosa Teniente Martínez, una mezcla entre Mary Poppins y La Teniente O´Neil cuyo peculiar método ha logrado enderezar hasta los casos más difíciles. Su lema: “No hay niños malos, solo niños que no se han cruzado en mi camino”. Sin los lujos a los que están acostumbrados, a los hermanos no les quedará más remedio que hacer algo que no han hecho nunca: trabajar en equipo.",
+    "poster_path": "/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
+    "poster_local": "imagenes_estrenos/Vaya_tropa_8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
+    "backdrop_path": null,
+    "backdrop_local": "",
+    "fecha_estreno": "2027-01-01T00:00:00.000Z",
+    "duración": "0 min",
+    "director": "Curro Velázquez",
+    "directores": [
+      {
+        "name": "Curro Velázquez",
+        "id": 82726
+      }
+    ],
+    "actores": [
+      {
+        "name": "Leo Harlem",
+        "id": 1423088,
+        "character": "",
+        "profile_path": "/nVlxRKjijyxLOslF8xCNGt20EBv.jpg"
+      },
+      {
+        "name": "El Langui",
+        "id": 1119394,
+        "character": "",
+        "profile_path": "/awxI3u7yUNEgUuQfYOVJkmKTtnR.jpg"
+      },
+      {
+        "name": "Alexandra Jiménez",
+        "id": 114460,
+        "character": "Teniente Martínez",
+        "profile_path": "/wkVjpWajYRV1Bj7OyJmmFcb5ixF.jpg"
+      },
+      {
+        "name": "Carlos Santos",
+        "id": 1050908,
+        "character": "",
+        "profile_path": "/pmTSpDOL3C1cH1ZKwVFp1Y041jd.jpg"
+      },
+      {
+        "name": "María Adánez",
+        "id": 560275,
+        "character": "",
+        "profile_path": "/rjnxRiyNJK8JLGVxfDihCFhB7um.jpg"
+      }
+    ],
+    "géneros": [
+      {
+        "id": 35,
+        "name": "Comedia"
+      }
+    ],
+    "popularidad": 1.0596,
+    "puntuación": 0.0,
+    "votos": 0,
+    "adulto": false,
+    "video": false,
+    "año": "2027",
+    "imágenes": {
+      "backdrops": [],
+      "posters": [
+        {
+          "aspect_ratio": 0.667,
+          "height": 1344,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
+          "vote_average": 3.334,
+          "vote_count": 1,
+          "width": 896
+        },
+        {
+          "aspect_ratio": 0.702,
+          "height": 1368,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/bwL0FrsS1E5bv4AANXSL6SYnjGD.jpg",
+          "vote_average": 0.166,
+          "vote_count": 1,
+          "width": 960
+        }
+      ]
+    },
+    "última_actualización": "2026-12-28 22:10:54"
   },
   {
     "id": 1548560,
@@ -871,97 +971,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:50"
-  },
-  {
-    "id": 1783068,
-    "tmdb_id": 1783068,
-    "título": "Vaya tropa",
-    "título_original": "Vaya tropa",
-    "sinopsis": "Montse y Berto, unos padres desesperados que han probado todos los métodos educativos a su alcance con sus cuatro hijos malcriados, deciden contratar los servicios de la temible y misteriosa Teniente Martínez, una mezcla entre Mary Poppins y La Teniente O´Neil cuyo peculiar método ha logrado enderezar hasta los casos más difíciles. Su lema: “No hay niños malos, solo niños que no se han cruzado en mi camino”. Sin los lujos a los que están acostumbrados, a los hermanos no les quedará más remedio que hacer algo que no han hecho nunca: trabajar en equipo.",
-    "poster_path": "/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
-    "poster_local": "imagenes_estrenos/Vaya_tropa_8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
-    "backdrop_path": null,
-    "backdrop_local": "",
-    "fecha_estreno": "2027-01-01T00:00:00.000Z",
-    "duración": "0 min",
-    "director": "Curro Velázquez",
-    "directores": [
-      {
-        "name": "Curro Velázquez",
-        "id": 82726
-      }
-    ],
-    "actores": [
-      {
-        "name": "Leo Harlem",
-        "id": 1423088,
-        "character": "",
-        "profile_path": "/nVlxRKjijyxLOslF8xCNGt20EBv.jpg"
-      },
-      {
-        "name": "El Langui",
-        "id": 1119394,
-        "character": "",
-        "profile_path": "/awxI3u7yUNEgUuQfYOVJkmKTtnR.jpg"
-      },
-      {
-        "name": "Alexandra Jiménez",
-        "id": 114460,
-        "character": "Teniente Martínez",
-        "profile_path": "/wkVjpWajYRV1Bj7OyJmmFcb5ixF.jpg"
-      },
-      {
-        "name": "Carlos Santos",
-        "id": 1050908,
-        "character": "",
-        "profile_path": "/pmTSpDOL3C1cH1ZKwVFp1Y041jd.jpg"
-      },
-      {
-        "name": "María Adánez",
-        "id": 560275,
-        "character": "",
-        "profile_path": "/rjnxRiyNJK8JLGVxfDihCFhB7um.jpg"
-      }
-    ],
-    "géneros": [
-      {
-        "id": 35,
-        "name": "Comedia"
-      }
-    ],
-    "popularidad": 1.0596,
-    "puntuación": 0.0,
-    "votos": 0,
-    "adulto": false,
-    "video": false,
-    "año": "2027",
-    "imágenes": {
-      "backdrops": [],
-      "posters": [
-        {
-          "aspect_ratio": 0.667,
-          "height": 1344,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/8BY3QKeM9sgx7CzHosDQSw6164v.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 896
-        },
-        {
-          "aspect_ratio": 0.702,
-          "height": 1368,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/bwL0FrsS1E5bv4AANXSL6SYnjGD.jpg",
-          "vote_average": 0.166,
-          "vote_count": 1,
-          "width": 960
-        }
-      ]
-    },
-    "última_actualización": "2026-12-28 10:11:50"
+    "última_actualización": "2026-12-28 22:10:54"
   },
   {
     "id": 1377237,
@@ -1029,8 +1039,8 @@
       }
     ],
     "popularidad": 32.4707,
-    "puntuación": 8.025,
-    "votos": 1014,
+    "puntuación": 8.021,
+    "votos": 1018,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -1140,7 +1150,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:46"
+    "última_actualización": "2026-12-28 22:10:52"
   },
   {
     "id": 1318864,
@@ -1204,7 +1214,7 @@
       }
     ],
     "popularidad": 4.8802,
-    "puntuación": 6.619,
+    "puntuación": 6.6,
     "votos": 88,
     "adulto": false,
     "video": false,
@@ -1295,7 +1305,91 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:49"
+    "última_actualización": "2026-12-28 22:10:53"
+  },
+  {
+    "id": 1704914,
+    "tmdb_id": 1704914,
+    "título": "Carta blanca",
+    "título_original": "Carta blanca",
+    "sinopsis": "Juan Faura se alista en la Legión para ser enviado a la Guerra de Marruecos. Allí queda atrapado en la venganza personal del jefe de pelotón, el sargento Antonio Bermejo, cuyo hermano acaba de ser torturado y asesinado en el Desastre de Annual. Ciego de ira, Bermejo arrastra a sus hombres a una misión suicida contra un poblado bereber que acabará en violencia desatada, locura y muerte.",
+    "poster_path": "/awFDqnXnVyreMLmiFS3miSziDW1.jpg",
+    "poster_local": "imagenes_estrenos/Carta_blanca_awFDqnXnVyreMLmiFS3miSziDW1.jpg",
+    "backdrop_path": null,
+    "backdrop_local": "",
+    "fecha_estreno": "2027-01-06T00:00:00.000Z",
+    "duración": "0 min",
+    "director": "Gerardo Herrero",
+    "directores": [
+      {
+        "name": "Gerardo Herrero",
+        "id": 47059
+      }
+    ],
+    "actores": [
+      {
+        "name": "Iván Pellicer",
+        "id": 1915027,
+        "character": "Juan Faura",
+        "profile_path": "/uhwAlJ5hbHri3TUmAno9NcOA1MV.jpg"
+      },
+      {
+        "name": "Víctor Clavijo Cobos",
+        "id": 932050,
+        "character": "Sargento Antonio Bermejo",
+        "profile_path": "/f7aluwKTHUC8OLpOMxndFCrYwI3.jpg"
+      },
+      {
+        "name": "Salva Reina",
+        "id": 1413918,
+        "character": "",
+        "profile_path": "/v3R6t0PyZ8Aqa4KZ6RC3h4xZryX.jpg"
+      },
+      {
+        "name": "Joel Bosqued",
+        "id": 1300672,
+        "character": "",
+        "profile_path": "/pTCPqrbf9dtHUf4be3TANv6hRSL.jpg"
+      },
+      {
+        "name": "Roberto Sebazco",
+        "id": 6251378,
+        "character": "",
+        "profile_path": null
+      }
+    ],
+    "géneros": [
+      {
+        "id": 10752,
+        "name": "Bélica"
+      },
+      {
+        "id": 53,
+        "name": "Suspense"
+      }
+    ],
+    "popularidad": 1.5077,
+    "puntuación": 0.0,
+    "votos": 0,
+    "adulto": false,
+    "video": false,
+    "año": "2027",
+    "imágenes": {
+      "backdrops": [],
+      "posters": [
+        {
+          "aspect_ratio": 0.667,
+          "height": 3000,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/awFDqnXnVyreMLmiFS3miSziDW1.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 2000
+        }
+      ]
+    },
+    "última_actualización": "2026-12-28 22:10:54"
   },
   {
     "id": 1356484,
@@ -1430,91 +1524,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:49"
-  },
-  {
-    "id": 1704914,
-    "tmdb_id": 1704914,
-    "título": "Carta blanca",
-    "título_original": "Carta blanca",
-    "sinopsis": "Juan Faura se alista en la Legión para ser enviado a la Guerra de Marruecos. Allí queda atrapado en la venganza personal del jefe de pelotón, el sargento Antonio Bermejo, cuyo hermano acaba de ser torturado y asesinado en el Desastre de Annual. Ciego de ira, Bermejo arrastra a sus hombres a una misión suicida contra un poblado bereber que acabará en violencia desatada, locura y muerte.",
-    "poster_path": "/awFDqnXnVyreMLmiFS3miSziDW1.jpg",
-    "poster_local": "imagenes_estrenos/Carta_blanca_awFDqnXnVyreMLmiFS3miSziDW1.jpg",
-    "backdrop_path": null,
-    "backdrop_local": "",
-    "fecha_estreno": "2027-01-06T00:00:00.000Z",
-    "duración": "0 min",
-    "director": "Gerardo Herrero",
-    "directores": [
-      {
-        "name": "Gerardo Herrero",
-        "id": 47059
-      }
-    ],
-    "actores": [
-      {
-        "name": "Iván Pellicer",
-        "id": 1915027,
-        "character": "Juan Faura",
-        "profile_path": "/uhwAlJ5hbHri3TUmAno9NcOA1MV.jpg"
-      },
-      {
-        "name": "Víctor Clavijo Cobos",
-        "id": 932050,
-        "character": "Sargento Antonio Bermejo",
-        "profile_path": "/f7aluwKTHUC8OLpOMxndFCrYwI3.jpg"
-      },
-      {
-        "name": "Salva Reina",
-        "id": 1413918,
-        "character": "",
-        "profile_path": "/v3R6t0PyZ8Aqa4KZ6RC3h4xZryX.jpg"
-      },
-      {
-        "name": "Joel Bosqued",
-        "id": 1300672,
-        "character": "",
-        "profile_path": "/pTCPqrbf9dtHUf4be3TANv6hRSL.jpg"
-      },
-      {
-        "name": "Roberto Sebazco",
-        "id": 6251378,
-        "character": "",
-        "profile_path": null
-      }
-    ],
-    "géneros": [
-      {
-        "id": 10752,
-        "name": "Bélica"
-      },
-      {
-        "id": 53,
-        "name": "Suspense"
-      }
-    ],
-    "popularidad": 1.5077,
-    "puntuación": 0.0,
-    "votos": 0,
-    "adulto": false,
-    "video": false,
-    "año": "2027",
-    "imágenes": {
-      "backdrops": [],
-      "posters": [
-        {
-          "aspect_ratio": 0.667,
-          "height": 3000,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/awFDqnXnVyreMLmiFS3miSziDW1.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 2000
-        }
-      ]
-    },
-    "última_actualización": "2026-12-28 10:11:50"
+    "última_actualización": "2026-12-28 22:10:54"
   },
   {
     "id": 1421903,
@@ -1574,8 +1584,8 @@
       }
     ],
     "popularidad": 101.8082,
-    "puntuación": 7.5,
-    "votos": 34,
+    "puntuación": 7.6,
+    "votos": 39,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -1583,23 +1593,23 @@
       "backdrops": [
         {
           "aspect_ratio": 1.778,
-          "height": 1437,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
-          "vote_average": 4.818,
-          "vote_count": 11,
-          "width": 2555
-        },
-        {
-          "aspect_ratio": 1.778,
           "height": 2160,
           "iso_3166_1": null,
           "iso_639_1": null,
           "file_path": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
-          "vote_average": 2.278,
-          "vote_count": 3,
+          "vote_average": 8.034,
+          "vote_count": 5,
           "width": 3840
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 1437,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+          "vote_average": 4.154,
+          "vote_count": 13,
+          "width": 2555
         },
         {
           "aspect_ratio": 1.778,
@@ -1685,7 +1695,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:46"
+    "última_actualización": "2026-12-28 22:10:52"
   },
   {
     "id": 848700,
@@ -1753,8 +1763,8 @@
       }
     ],
     "popularidad": 12.236,
-    "puntuación": 7.4,
-    "votos": 82,
+    "puntuación": 7.373,
+    "votos": 83,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -1854,7 +1864,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:47"
+    "última_actualización": "2026-12-28 22:10:53"
   },
   {
     "id": 1341138,
@@ -1918,7 +1928,7 @@
       }
     ],
     "popularidad": 10.8545,
-    "puntuación": 6.301,
+    "puntuación": 6.3,
     "votos": 88,
     "adulto": false,
     "video": false,
@@ -2029,7 +2039,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:48"
+    "última_actualización": "2026-12-28 22:10:53"
   },
   {
     "id": 587357,
@@ -2165,7 +2175,7 @@
       ],
       "posters": []
     },
-    "última_actualización": "2026-12-28 10:11:48"
+    "última_actualización": "2026-12-28 22:10:53"
   },
   {
     "id": 1455247,
@@ -2225,8 +2235,8 @@
       }
     ],
     "popularidad": 3.0724,
-    "puntuación": 6.111,
-    "votos": 9,
+    "puntuación": 6.3,
+    "votos": 10,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -2296,7 +2306,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:49"
+    "última_actualización": "2026-12-28 22:10:54"
   },
   {
     "id": 1860785,
@@ -2373,7 +2383,7 @@
       "backdrops": [],
       "posters": []
     },
-    "última_actualización": "2026-12-28 10:11:49"
+    "última_actualización": "2026-12-28 22:10:53"
   },
   {
     "id": 1401459,
@@ -2433,7 +2443,7 @@
       }
     ],
     "popularidad": 26.6422,
-    "puntuación": 7.272,
+    "puntuación": 7.3,
     "votos": 278,
     "adulto": false,
     "video": false,
@@ -2544,7 +2554,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:46"
+    "última_actualización": "2026-12-28 22:10:52"
   },
   {
     "id": 1440769,
@@ -2703,7 +2713,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:47"
+    "última_actualización": "2026-12-28 22:10:52"
   },
   {
     "id": 621304,
@@ -2882,7 +2892,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:48"
+    "última_actualización": "2026-12-28 22:10:53"
   },
   {
     "id": 1084728,
@@ -3059,7 +3069,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:48"
+    "última_actualización": "2026-12-28 22:10:53"
   },
   {
     "id": 1421967,
@@ -3190,6 +3200,6 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 10:11:48"
+    "última_actualización": "2026-12-28 22:10:53"
   }
 ]
