@@ -1,0 +1,7 @@
+2026-12-28 10:11:44,656 - INFO - Iniciando proceso de scraping
+2026-12-28 10:11:45,430 - ERROR - No se pudo recuperar la crítica de DIOS MÍO, PERO ¿QUÉ NOS HAS HECHO?  de Philippe de Chauveron: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-28 10:11:45,436 - INFO - Críticas reparadas: 0, sin poder reparar: 1
+2026-12-28 10:11:45,438 - INFO - Posts existentes encontrados: 2825
+2026-12-28 10:11:45,438 - INFO - Intentando obtener posts desde: https://ghostintheblog.com/
+2026-12-28 10:11:45,947 - ERROR - Error al obtener posts: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-28 10:11:45,948 - INFO - Proceso completado. Posts nuevos guardados: 0
