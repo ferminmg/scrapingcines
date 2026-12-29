@@ -12,6 +12,11 @@
                 "fecha": "2026-12-30",
                 "hora": "20:55",
                 "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=36087"
+            },
+            {
+                "fecha": "2027-01-05",
+                "hora": "20:10",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=vengadores-doomsday&session=36231"
             }
         ],
         "cine": "Yelmo Itaroa",
@@ -39,6 +44,24 @@
         "sinopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
         "año": "2026",
         "tmdb_id": 1260649
+    },
+    {
+        "título": "Angry Birds 3: La película",
+        "cartel": "imagenes_filmaffinity/tmdb_sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+        "horarios": [
+            {
+                "fecha": "2027-01-05",
+                "hora": "20:05",
+                "enlace_entradas": "https://cineyelmo.com/es/asientos?country=es&cinema=itaroa-navarra&selected=itaroa-navarra&movie=angry-birds-3-la-pelicula&session=36220"
+            }
+        ],
+        "cine": "Yelmo Itaroa",
+        "director": "John Rice",
+        "duración": "96 min",
+        "actores": "Jason Sudeikis, Josh Gad, Rachel Bloom, Emma Myers, Walker Scobell",
+        "sinopsis": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+        "año": "2026",
+        "tmdb_id": 1300926
     },
     {
         "título": "Licántropo",
