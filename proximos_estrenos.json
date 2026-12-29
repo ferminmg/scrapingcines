@@ -243,9 +243,9 @@
         "name": "Ciencia ficción"
       }
     ],
-    "popularidad": 50.8895,
-    "puntuación": 6.9,
-    "votos": 11,
+    "popularidad": 51.1861,
+    "puntuación": 7.0,
+    "votos": 14,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -355,7 +355,142 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:52"
+    "última_actualización": "2026-12-29 10:10:19"
+  },
+  {
+    "id": 1532610,
+    "tmdb_id": 1532610,
+    "título": "Ink. El escándalo es noticia",
+    "título_original": "INK",
+    "sinopsis": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
+    "poster_path": "/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+    "poster_local": "imagenes_estrenos/Ink__El_esc_ndalo_es_noticia_szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+    "backdrop_path": "/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
+    "backdrop_local": "imagenes_estrenos/Ink__El_esc_ndalo_es_noticia_backdrop_sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+    "fecha_estreno": "2027-01-01T00:00:00.000Z",
+    "duración": "116 min",
+    "director": "Danny Boyle",
+    "directores": [
+      {
+        "name": "Danny Boyle",
+        "id": 2034
+      }
+    ],
+    "actores": [
+      {
+        "name": "Jack O'Connell",
+        "id": 85065,
+        "character": "Larry Lamb",
+        "profile_path": "/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
+      },
+      {
+        "name": "Guy Pearce",
+        "id": 529,
+        "character": "Rupert Murdoch",
+        "profile_path": "/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
+      },
+      {
+        "name": "Claire Foy",
+        "id": 120932,
+        "character": "Jules Davies",
+        "profile_path": "/pI1lOswQWZRhc8TKu0MESulw9uF.jpg"
+      },
+      {
+        "name": "Blake Harrison",
+        "id": 222068,
+        "character": "Ray Mills",
+        "profile_path": "/nySNwcX863hwevtLbJPOdlTLftf.jpg"
+      },
+      {
+        "name": "Patrick Kennedy",
+        "id": 14432,
+        "character": "Bernard Shrimsley",
+        "profile_path": "/9XDKu09p1TuGdAaLbisa0Lngcmv.jpg"
+      }
+    ],
+    "géneros": [
+      {
+        "id": 36,
+        "name": "Historia"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      }
+    ],
+    "popularidad": 18.6338,
+    "puntuación": 6.3,
+    "votos": 14,
+    "adulto": false,
+    "video": false,
+    "año": "2026",
+    "imágenes": {
+      "backdrops": [
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
+          "vote_average": 5.786,
+          "vote_count": 7,
+          "width": 3840
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 720,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/jAEOcxjzESltrJFTJAPNdRYl0N1.jpg",
+          "vote_average": 3.334,
+          "vote_count": 1,
+          "width": 1280
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/1Ndz1sLeCJhHUvQkL24aaGGocPF.jpg",
+          "vote_average": 3.334,
+          "vote_count": 1,
+          "width": 3840
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/yV5ybC6HHzUYCEogtFzOeUvxRYt.jpg",
+          "vote_average": 2.278,
+          "vote_count": 3,
+          "width": 3840
+        },
+        {
+          "aspect_ratio": 1.778,
+          "height": 2160,
+          "iso_3166_1": null,
+          "iso_639_1": null,
+          "file_path": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+          "vote_average": 2.278,
+          "vote_count": 3,
+          "width": 3840
+        }
+      ],
+      "posters": [
+        {
+          "aspect_ratio": 0.675,
+          "height": 2880,
+          "iso_3166_1": "ES",
+          "iso_639_1": "es",
+          "file_path": "/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "width": 1945
+        }
+      ]
+    },
+    "última_actualización": "2026-12-29 10:10:19"
   },
   {
     "id": 1437981,
@@ -422,7 +557,7 @@
         "name": "Bélica"
       }
     ],
-    "popularidad": 15.2807,
+    "popularidad": 15.7521,
     "puntuación": 7.458,
     "votos": 48,
     "adulto": false,
@@ -534,142 +669,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:53"
-  },
-  {
-    "id": 1532610,
-    "tmdb_id": 1532610,
-    "título": "Ink. El escándalo es noticia",
-    "título_original": "INK",
-    "sinopsis": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
-    "poster_path": "/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
-    "poster_local": "imagenes_estrenos/Ink__El_esc_ndalo_es_noticia_szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
-    "backdrop_path": "/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
-    "backdrop_local": "imagenes_estrenos/Ink__El_esc_ndalo_es_noticia_backdrop_sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
-    "fecha_estreno": "2027-01-01T00:00:00.000Z",
-    "duración": "116 min",
-    "director": "Danny Boyle",
-    "directores": [
-      {
-        "name": "Danny Boyle",
-        "id": 2034
-      }
-    ],
-    "actores": [
-      {
-        "name": "Jack O'Connell",
-        "id": 85065,
-        "character": "Larry Lamb",
-        "profile_path": "/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
-      },
-      {
-        "name": "Guy Pearce",
-        "id": 529,
-        "character": "Rupert Murdoch",
-        "profile_path": "/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
-      },
-      {
-        "name": "Claire Foy",
-        "id": 120932,
-        "character": "Jules Davies",
-        "profile_path": "/pI1lOswQWZRhc8TKu0MESulw9uF.jpg"
-      },
-      {
-        "name": "Blake Harrison",
-        "id": 222068,
-        "character": "Ray Mills",
-        "profile_path": "/nySNwcX863hwevtLbJPOdlTLftf.jpg"
-      },
-      {
-        "name": "Patrick Kennedy",
-        "id": 14432,
-        "character": "Bernard Shrimsley",
-        "profile_path": "/9XDKu09p1TuGdAaLbisa0Lngcmv.jpg"
-      }
-    ],
-    "géneros": [
-      {
-        "id": 36,
-        "name": "Historia"
-      },
-      {
-        "id": 18,
-        "name": "Drama"
-      }
-    ],
-    "popularidad": 13.4003,
-    "puntuación": 6.231,
-    "votos": 13,
-    "adulto": false,
-    "video": false,
-    "año": "2026",
-    "imágenes": {
-      "backdrops": [
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/o7aTuyeSTmmXwYCc2aRRBEDI5V2.jpg",
-          "vote_average": 5.786,
-          "vote_count": 7,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 720,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/jAEOcxjzESltrJFTJAPNdRYl0N1.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 1280
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/1Ndz1sLeCJhHUvQkL24aaGGocPF.jpg",
-          "vote_average": 3.334,
-          "vote_count": 1,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/yV5ybC6HHzUYCEogtFzOeUvxRYt.jpg",
-          "vote_average": 2.278,
-          "vote_count": 3,
-          "width": 3840
-        },
-        {
-          "aspect_ratio": 1.778,
-          "height": 2160,
-          "iso_3166_1": null,
-          "iso_639_1": null,
-          "file_path": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
-          "vote_average": 2.278,
-          "vote_count": 3,
-          "width": 3840
-        }
-      ],
-      "posters": [
-        {
-          "aspect_ratio": 0.675,
-          "height": 2880,
-          "iso_3166_1": "ES",
-          "iso_639_1": "es",
-          "file_path": "/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
-          "vote_average": 0.0,
-          "vote_count": 0,
-          "width": 1945
-        }
-      ]
-    },
-    "última_actualización": "2026-12-28 22:10:53"
+    "última_actualización": "2026-12-29 10:10:19"
   },
   {
     "id": 1509676,
@@ -728,7 +728,7 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 1.0716,
+    "popularidad": 1.2037,
     "puntuación": 8.214,
     "votos": 7,
     "adulto": false,
@@ -780,7 +780,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:54"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 1783068,
@@ -839,7 +839,7 @@
         "name": "Comedia"
       }
     ],
-    "popularidad": 1.0596,
+    "popularidad": 1.145,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -870,7 +870,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:54"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 1548560,
@@ -929,7 +929,7 @@
         "name": "Comedia"
       }
     ],
-    "popularidad": 0.7378,
+    "popularidad": 0.7696,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -971,7 +971,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:54"
+    "última_actualización": "2026-12-29 10:10:21"
   },
   {
     "id": 1377237,
@@ -1038,9 +1038,9 @@
         "name": "Suspense"
       }
     ],
-    "popularidad": 32.4707,
+    "popularidad": 32.9888,
     "puntuación": 8.021,
-    "votos": 1018,
+    "votos": 1019,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -1150,7 +1150,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:52"
+    "última_actualización": "2026-12-29 10:10:19"
   },
   {
     "id": 1318864,
@@ -1213,7 +1213,7 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 4.8802,
+    "popularidad": 4.4664,
     "puntuación": 6.6,
     "votos": 88,
     "adulto": false,
@@ -1305,7 +1305,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:53"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 1704914,
@@ -1368,7 +1368,7 @@
         "name": "Suspense"
       }
     ],
-    "popularidad": 1.5077,
+    "popularidad": 1.9522,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -1389,7 +1389,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:54"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 1356484,
@@ -1452,7 +1452,7 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 1.4738,
+    "popularidad": 1.3347,
     "puntuación": 7.7,
     "votos": 39,
     "adulto": false,
@@ -1524,7 +1524,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:54"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 1421903,
@@ -1534,7 +1534,7 @@
     "sinopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
     "poster_path": "/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
     "poster_local": "imagenes_estrenos/Licantropo_bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
-    "backdrop_path": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+    "backdrop_path": "/1FJ1T657TcQFqavlf4blZayajOr.jpg",
     "backdrop_local": "imagenes_estrenos/Licantropo_backdrop_jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
     "fecha_estreno": "2027-01-08T00:00:00.000Z",
     "duración": "120 min",
@@ -1583,9 +1583,9 @@
         "name": "Terror"
       }
     ],
-    "popularidad": 101.8082,
+    "popularidad": 121.263,
     "puntuación": 7.6,
-    "votos": 39,
+    "votos": 42,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -1695,7 +1695,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:52"
+    "última_actualización": "2026-12-29 10:10:19"
   },
   {
     "id": 848700,
@@ -1762,9 +1762,9 @@
         "name": "Suspense"
       }
     ],
-    "popularidad": 12.236,
-    "puntuación": 7.373,
-    "votos": 83,
+    "popularidad": 13.8062,
+    "puntuación": 7.381,
+    "votos": 84,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -1864,7 +1864,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:53"
+    "última_actualización": "2026-12-29 10:10:19"
   },
   {
     "id": 1341138,
@@ -1927,9 +1927,9 @@
         "name": "Comedia"
       }
     ],
-    "popularidad": 10.8545,
-    "puntuación": 6.3,
-    "votos": 88,
+    "popularidad": 11.3801,
+    "puntuación": 6.255,
+    "votos": 92,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -2039,7 +2039,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:53"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 587357,
@@ -2114,7 +2114,7 @@
         "name": "Familia"
       }
     ],
-    "popularidad": 4.6343,
+    "popularidad": 3.8116,
     "puntuación": 7.583,
     "votos": 12,
     "adulto": false,
@@ -2175,7 +2175,7 @@
       ],
       "posters": []
     },
-    "última_actualización": "2026-12-28 22:10:53"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 1455247,
@@ -2234,7 +2234,7 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 3.0724,
+    "popularidad": 3.3671,
     "puntuación": 6.3,
     "votos": 10,
     "adulto": false,
@@ -2306,7 +2306,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:54"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 1860785,
@@ -2373,7 +2373,7 @@
         "name": "Familia"
       }
     ],
-    "popularidad": 3.3259,
+    "popularidad": 3.4289,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -2383,7 +2383,7 @@
       "backdrops": [],
       "posters": []
     },
-    "última_actualización": "2026-12-28 22:10:53"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 1401459,
@@ -2442,9 +2442,9 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 26.6422,
-    "puntuación": 7.3,
-    "votos": 278,
+    "popularidad": 26.5215,
+    "puntuación": 7.265,
+    "votos": 281,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -2554,7 +2554,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:52"
+    "última_actualización": "2026-12-29 10:10:19"
   },
   {
     "id": 1440769,
@@ -2621,7 +2621,7 @@
         "name": "Suspense"
       }
     ],
-    "popularidad": 20.1852,
+    "popularidad": 22.2794,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -2713,7 +2713,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:52"
+    "última_actualización": "2026-12-29 10:10:19"
   },
   {
     "id": 621304,
@@ -2780,7 +2780,7 @@
         "name": "Aventura"
       }
     ],
-    "popularidad": 11.0596,
+    "popularidad": 12.0467,
     "puntuación": 0.0,
     "votos": 0,
     "adulto": false,
@@ -2892,7 +2892,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:53"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 1084728,
@@ -2967,9 +2967,9 @@
         "name": "Fantasía"
       }
     ],
-    "popularidad": 8.5371,
-    "puntuación": 5.924,
-    "votos": 33,
+    "popularidad": 8.8052,
+    "puntuación": 5.957,
+    "votos": 35,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -3069,7 +3069,7 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:53"
+    "última_actualización": "2026-12-29 10:10:20"
   },
   {
     "id": 1421967,
@@ -3128,9 +3128,9 @@
         "name": "Drama"
       }
     ],
-    "popularidad": 6.0368,
-    "puntuación": 6.818,
-    "votos": 99,
+    "popularidad": 6.0339,
+    "puntuación": 6.777,
+    "votos": 101,
     "adulto": false,
     "video": false,
     "año": "2026",
@@ -3200,6 +3200,6 @@
         }
       ]
     },
-    "última_actualización": "2026-12-28 22:10:53"
+    "última_actualización": "2026-12-29 10:10:20"
   }
 ]
