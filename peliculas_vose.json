@@ -1,68 +1,5 @@
 [
     {
-        "título": "Dune: Parte Tres",
-        "cartel": "imagenes_peliculas/tmdb_uj4eugmfnac4chbvetrz04mxzka.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-30",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
-            {
-                "fecha": "2027-01-01",
-                "hora": "20:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104173&eventCode=105167"
-            },
-            {
-                "fecha": "2027-01-02",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104192&eventCode=105167"
-            },
-            {
-                "fecha": "2027-01-03",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104212&eventCode=105167"
-            },
-            {
-                "fecha": "2027-01-04",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104230&eventCode=105167"
-            },
-            {
-                "fecha": "2027-01-05",
-                "hora": "21:30",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104244&eventCode=105167"
-            }
-        ],
-        "cine": "Golem Baiona",
-        "director": "Denis Villeneuve",
-        "duración": "150 min",
-        "actores": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Anya Taylor-Joy",
-        "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-        "año": "2026",
-        "tmdb_id": 1170608,
-        "nota": null
-    },
-    {
-        "título": "Vengadores: Doomsday",
-        "cartel": "imagenes_peliculas/tmdb_iubn6i1prmut03jpw7n7w0fd8em.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-30",
-                "hora": "21:40",
-                "enlace_entradas": ""
-            }
-        ],
-        "cine": "Golem Baiona",
-        "director": "Joe Russo, Anthony Russo",
-        "duración": "165 min",
-        "actores": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
-        "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-        "año": "2026",
-        "tmdb_id": 1003596,
-        "nota": null
-    },
-    {
         "título": "Ink. El escándalo es noticia",
         "cartel": "imagenes_peliculas/tmdb_szw4ulom6cddb5uocfwkbybcxme.jpg",
         "horarios": [
@@ -112,6 +49,45 @@
         "nota": null
     },
     {
+        "título": "Dune: Parte Tres",
+        "cartel": "imagenes_peliculas/tmdb_uj4eugmfnac4chbvetrz04mxzka.jpg",
+        "horarios": [
+            {
+                "fecha": "2027-01-01",
+                "hora": "20:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104173&eventCode=105167"
+            },
+            {
+                "fecha": "2027-01-02",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104192&eventCode=105167"
+            },
+            {
+                "fecha": "2027-01-03",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104212&eventCode=105167"
+            },
+            {
+                "fecha": "2027-01-04",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104230&eventCode=105167"
+            },
+            {
+                "fecha": "2027-01-05",
+                "hora": "21:30",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=1&perfCode=104244&eventCode=105167"
+            }
+        ],
+        "cine": "Golem Baiona",
+        "director": "Denis Villeneuve",
+        "duración": "150 min",
+        "actores": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Anya Taylor-Joy",
+        "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+        "año": "2026",
+        "tmdb_id": 1170608,
+        "nota": null
+    },
+    {
         "título": "Zinema eta Zientzia: Interstellar",
         "cartel": "imagenes_peliculas/tmdb_d1qkiytcef3gdtxvtfxfaqwwah9.jpg",
         "horarios": [
@@ -131,14 +107,58 @@
         "nota": null
     },
     {
+        "título": "Cobarde",
+        "cartel": "imagenes_peliculas/1797250918.jpg",
+        "horarios": [
+            {
+                "fecha": "2027-01-01",
+                "hora": "19:45",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94175&eventCode=116176"
+            },
+            {
+                "fecha": "2027-01-02",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94189&eventCode=116176"
+            },
+            {
+                "fecha": "2027-01-03",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94206&eventCode=116176"
+            },
+            {
+                "fecha": "2027-01-04",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94220&eventCode=116176"
+            },
+            {
+                "fecha": "2027-01-05",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94234&eventCode=116176"
+            },
+            {
+                "fecha": "2027-01-06",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94248&eventCode=116176"
+            },
+            {
+                "fecha": "2027-01-07",
+                "hora": "19:00",
+                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94262&eventCode=116176"
+            }
+        ],
+        "cine": "Golem Yamaguchi",
+        "director": "Lucas D´Hont",
+        "duración": "127 min",
+        "actores": "Emmanuel Macchia, Valentin Campagne, Jef Jacobs, Willem De Schryver",
+        "sinopsis": "1916. Primera Guerra Mundial. Pierre es un joven soldado belga, recién llegado al frente, que está ansioso por demostrar su valía. Allí conoce a Francis , que intenta levantar el ánimo de sus compañeros montando un espectáculo teatral. En medio de la violencia, ambos hombres intentan encontrar la manera de escapar de la brutalidad de la guerra mientras se cuestionan qué es realmente la valentía .",
+        "año": null,
+        "tmdb_id": null,
+        "nota": null
+    },
+    {
         "título": "Puedes verlo todo",
         "cartel": "imagenes_peliculas/tmdb_hcufualgeqy1ykhd3i0hz5sgczl.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-30",
-                "hora": "20:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2027-01-01",
                 "hora": "21:00",
@@ -185,33 +205,9 @@
         "nota": null
     },
     {
-        "título": "Sucederá esta noche",
-        "cartel": "imagenes_peliculas/tmdb_27972yt9bp8tbtc37nbw4szo4jv.jpg",
-        "horarios": [
-            {
-                "fecha": "2026-12-30",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "Nanni Moretti",
-        "duración": "103 min",
-        "actores": "Louis Garrel, Jasmine Trinca, Angela Finocchiaro, Elena Lietti, Antonio De Matteo",
-        "sinopsis": "En Oslo, Thea y Matteo están esperando el nacimiento de su hijo. Mientras, en Bombay, Carlo le propone matrimonio a Greta en público. Siete años después, en Roma, Matteo juega al tenis cuando aparece Greta a jugar un set con él vestida de novia. Para él es amor a primera vista, pero ella acaba de casarse. La vida continúa, Matteo no logra olvidar a Greta, siete años después, se encuentran por casualidad. Ambos están casados y tienen hijos con otras personas. El amor siempre les reúne en el momento equivocado.  Basado libremente en el libro de relatos \"Legami\" de Eshkol Nevo.",
-        "año": "2026",
-        "tmdb_id": 1499546,
-        "nota": null
-    },
-    {
         "título": "Club Kid",
         "cartel": "imagenes_peliculas/tmdb_l4q1gzinmhpvqazciwmtblsb1t9.jpg",
         "horarios": [
-            {
-                "fecha": "2026-12-30",
-                "hora": "21:30",
-                "enlace_entradas": ""
-            },
             {
                 "fecha": "2027-01-01",
                 "hora": "22:00",
@@ -262,11 +258,6 @@
         "cartel": "imagenes_peliculas/tmdb_bldrhn76oinyielv1qw3tfdkqc8.jpg",
         "horarios": [
             {
-                "fecha": "2026-12-30",
-                "hora": "19:15",
-                "enlace_entradas": ""
-            },
-            {
                 "fecha": "2027-01-01",
                 "hora": "22:00",
                 "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94178&eventCode=112974"
@@ -309,55 +300,6 @@
         "sinopsis": "Poco antes del golpe de Estado chileno de 1973, los agentes de la CIA Chris y Lee son enviados desde Santiago a la Isla de Pascua por su jefa de la oficina, MJ. Entre las emblemáticas estatuas de la isla, y mientras los veteranos compañeros lidian con sus oscuros pasados ​​y conspiraciones actuales, el nuevo vínculo que Chris establece con un par de estudiantes rebeldes amenaza con desbaratar el viaje de todos a este remoto paraíso.",
         "año": "2026",
         "tmdb_id": 891621,
-        "nota": null
-    },
-    {
-        "título": "Cobarde",
-        "cartel": "imagenes_peliculas/1797250918.jpg",
-        "horarios": [
-            {
-                "fecha": "2027-01-01",
-                "hora": "19:45",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94175&eventCode=116176"
-            },
-            {
-                "fecha": "2027-01-02",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94189&eventCode=116176"
-            },
-            {
-                "fecha": "2027-01-03",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94206&eventCode=116176"
-            },
-            {
-                "fecha": "2027-01-04",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94220&eventCode=116176"
-            },
-            {
-                "fecha": "2027-01-05",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94234&eventCode=116176"
-            },
-            {
-                "fecha": "2027-01-06",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94248&eventCode=116176"
-            },
-            {
-                "fecha": "2027-01-07",
-                "hora": "19:00",
-                "enlace_entradas": "https://golem.es/golem/urlcheck.php?idCine=2&perfCode=94262&eventCode=116176"
-            }
-        ],
-        "cine": "Golem Yamaguchi",
-        "director": "Lucas D´Hont",
-        "duración": "127 min",
-        "actores": "Emmanuel Macchia, Valentin Campagne, Jef Jacobs, Willem De Schryver",
-        "sinopsis": "1916. Primera Guerra Mundial. Pierre es un joven soldado belga, recién llegado al frente, que está ansioso por demostrar su valía. Allí conoce a Francis , que intenta levantar el ánimo de sus compañeros montando un espectáculo teatral. En medio de la violencia, ambos hombres intentan encontrar la manera de escapar de la brutalidad de la guerra mientras se cuestionan qué es realmente la valentía .",
-        "año": null,
-        "tmdb_id": null,
         "nota": null
     },
     {
